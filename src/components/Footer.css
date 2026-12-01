@@ -1,0 +1,23 @@
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  margin-top: 2rem;
+  background: var(--color-forest);
+  color: var(--color-sage-light);
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a {
+  color: var(--color-sand);
+}
+
+footer a:hover {
+  color: var(--surface);
+}
