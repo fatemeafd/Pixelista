@@ -3,4 +3,5 @@ export type Member = {
   name: string;
   role: string;
   skills: string[];
+  image: string;
 };
