@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import type { Member } from "../types/member";
 import "./MemberCard.css";
 
@@ -16,9 +17,9 @@ function MemberCard({ member }: MemberCardProps) {
           <li key={skill}>{skill}</li>
         ))}
       </ul>
-      <a className="member-link" href={`/team/${member.slug}`}>
+      <Link className="member-link" to={`/team/${member.slug}`}>
         رزومه ←
-      </a>
+      </Link>
     </article>
   );
 }
