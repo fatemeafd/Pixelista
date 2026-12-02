@@ -32,6 +32,7 @@ export const members: Member[] = [
       "Git & GitHub · MCI Academy (2026)",
       "Front-end Bootcamp · MCI (2026)",
     ],
+    email: "fateme.ahmadifard1994@gmail.com",
   },
   {
     slug: "Elena",
@@ -44,6 +45,7 @@ export const members: Member[] = [
     linkedin: "",
     resume: "",
     education: [],
+    email: "",
   },
   {
     slug: "Kimia",
@@ -56,6 +58,7 @@ export const members: Member[] = [
     linkedin: "",
     resume: "",
     education: [],
+    email: "",
   },
   {
     slug: "Vania",
@@ -68,5 +71,6 @@ export const members: Member[] = [
     linkedin: "",
     resume: "",
     education: [],
+    email: "",
   },
 ];

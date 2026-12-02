@@ -9,4 +9,5 @@ export type Member = {
   linkedin: string;
   resume: string;
   education: string[];
+  email: string;
 };

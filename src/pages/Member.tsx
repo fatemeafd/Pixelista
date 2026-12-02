@@ -32,6 +32,9 @@ function Member() {
         </a>
 
         <p className="member-page__links">
+          <a href={`mailto:${member.email}`} aria-label="Email">
+            <img src="/svg/email.svg" alt="" width="28" height="28" />
+          </a>
           <a
             href={member.linkedin}
             target="_blank"
