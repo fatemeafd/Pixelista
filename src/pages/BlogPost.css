@@ -1,0 +1,124 @@
+
+.blog-post-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.blog-post-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.blog-post-breadcrumb a {
+  color: var(--color-brown);
+  font-weight: 700;
+}
+
+.blog-post-page article {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.blog-post-page h1 {
+  color: var(--color-brown-dark);
+  line-height: 1.9;
+  margin: 0 0 1rem;
+}
+
+.blog-post-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.blog-post-info a {
+  color: var(--color-brown-dark);
+  font-weight: 700;
+}
+
+.blog-post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.blog-post-tags span {
+  background: var(--color-sage-light);
+  color: var(--color-forest);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.blog-post-content {
+  color: var(--text);
+  line-height: 2.3;
+  white-space: pre-line;
+}
+
+.other-posts {
+  margin-top: 2rem;
+}
+
+.other-posts h2 {
+  color: var(--color-brown-dark);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.other-posts-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.other-posts-list a {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  color: var(--color-brown-dark);
+  line-height: 1.8;
+}
+
+.other-posts-list a:hover {
+  border-color: var(--color-brown);
+}
+
+.back-to-blog {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: var(--color-brown-dark);
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .blog-post-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .blog-post-page article {
+    padding: 1.2rem;
+  }
+
+  .blog-post-info {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .other-posts-list {
+    grid-template-columns: 1fr;
+  }
+}
