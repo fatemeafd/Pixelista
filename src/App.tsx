@@ -2,7 +2,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import "./App.css";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
-import Member from "./pages/Member";
+import MemberPage from "./pages/MemberPage";
 import Team from "./pages/Team";
 
 function App() {
@@ -13,7 +13,7 @@ function App() {
         <div className="app__content">
           <Routes>
             <Route path="/team" element={<Team />} />
-            <Route path="/team/:slug" element={<Member />} />
+            <Route path="/team/:slug" element={<MemberPage />} />
           </Routes>
         </div>
         <Footer />

@@ -1,8 +1,8 @@
 import { Link, useParams } from "react-router-dom";
 import { members } from "../data/members";
-import "./Member.css";
+import "./MemberPage.css";
 
-function Member() {
+function MemberPage() {
   const { slug } = useParams();
   const member = members.find((item) => item.slug === slug);
 
@@ -81,4 +81,4 @@ function Member() {
   );
 }
 
-export default Member;
+export default MemberPage;
