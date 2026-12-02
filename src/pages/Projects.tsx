@@ -12,6 +12,7 @@ const tags = [...new Set(projects.flatMap((project) => project.tags))].sort();
 
 function Projects() {
   const [searchParams, setSearchParams] = useSearchParams();
+
   const filters: ProjectFilterValues = {
     q: searchParams.get("q") ?? "",
     member: searchParams.get("member") ?? "",
@@ -29,8 +30,18 @@ function Projects() {
       }
     }
 
+    const onlySearchChanged =
+      next.q !== filters.q &&
+      next.member === filters.member &&
+      next.tag === filters.tag;
+
+    const isClearingFilters =
+      next.q === "" && next.member === "" && next.tag === "";
+
     if (params.toString() !== searchParams.toString()) {
-      setSearchParams(params);
+      setSearchParams(params, {
+        replace: onlySearchChanged && filters.q !== "" && !isClearingFilters,
+      });
     }
   }
 
