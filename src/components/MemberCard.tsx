@@ -18,8 +18,26 @@ function MemberCard({ member }: MemberCardProps) {
         ))}
       </ul>
       <Link className="member-link" to={`/team/${member.slug}`}>
-        رزومه ←
+        رزومه
       </Link>
+      <p className="member-card__links">
+        <a
+          href={member.github}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="GitHub"
+        >
+          <img src="/svg/github.svg" alt="" width="28" height="28" />
+        </a>
+        <a
+          href={member.linkedin}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="LinkedIn"
+        >
+          <img src="/svg/linkedin.svg" alt="" width="28" height="28" />
+        </a>
+      </p>
     </article>
   );
 }
