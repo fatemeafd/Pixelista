@@ -6,7 +6,7 @@ export const members: Member[] = [
     name: "فاطمه",
     role: "",
     skills: ["React", "CSS"],
-    image: "/public/members/fateme.jpg",
+    image: "/members/fateme.jpg",
   },
   {
     slug: "Elena",
