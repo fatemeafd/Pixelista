@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import Toast from "../components/Toast";
 import { members } from "../data/members";
 import "./MemberPage.css";
 
@@ -69,9 +70,7 @@ function MemberPage() {
           </a>
         </p>
 
-        {emailMessage && (
-          <span className="member-page__email-msg">{emailMessage}</span>
-        )}
+        <Toast message={emailMessage} />
       </aside>
 
       <div className="member-content">

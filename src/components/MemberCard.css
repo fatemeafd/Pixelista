@@ -87,8 +87,16 @@
   margin: 0.5rem 0 0;
 }
 
+.member-card__links button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
 .member-card__links img {
   width: 28px;
   height: 28px;
   display: block;
 }
+

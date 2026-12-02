@@ -44,11 +44,6 @@
   cursor: pointer;
 }
 
-.member-page__email-msg {
-  margin-top: 0.5rem;
-  font-size: 0.85rem;
-}
-
 .member-page__links {
   display: flex;
   align-items: center;
