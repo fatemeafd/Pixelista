@@ -24,7 +24,7 @@ function ProjectCard({ project }: ProjectCardProps) {
         />
       )}
 
-      <h2>{project.title}</h2>
+      <h2 dir="auto">{project.title}</h2>
       <p className="project-card__description">
         {project.description}
       </p>

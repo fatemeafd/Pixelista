@@ -29,7 +29,7 @@ function ProjectDetails() {
         → بازگشت به پروژه‌ها
       </Link>
       <article className="project-details__content">
-        <h1>{project.title}</h1>
+        <h1 dir="auto">{project.title}</h1>
         <p>{project.description}</p>
         {project.image && (
           <img

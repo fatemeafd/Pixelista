@@ -16,8 +16,9 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
         <input
           id="project-search"
           type="search"
+          dir="auto"
           value={filters.q}
-          placeholder="نام پروژه، عضو تیم یا تکنولوژی..."
+          placeholder="نام پروژه، عضو تیم یا تکنولوژی…"
           onChange={(e) => onChange({ ...filters, q: e.target.value })}
         />
       </div>
