@@ -18,26 +18,20 @@ function Member() {
 
   return (
     <main className="member-page">
-      <img
-        className="member-page__avatar"
-        src={member.image}
-        alt={member.name}
-      />
-      <h1>{member.name}</h1>
-      <p className="member-page__role">{member.role}</p>
+      <aside className="member-sidebar">
+        <img
+          className="member-page__avatar"
+          src={member.image}
+          alt={member.name}
+        />
+        <h1>{member.name}</h1>
+        <p className="member-page__role">{member.role}</p>
 
-      <a className="member-page__resume" href={member.resume} download>
-        دانلود رزومه (PDF) ⬇
-      </a>
+        <a className="member-page__resume" href={member.resume} download>
+          دانلود رزومه (PDF) ⬇
+        </a>
 
-          <a
-            href={member.github}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-          >
-            <img src="/svg/github.svg" alt="" width="28" height="28" />
-          </a>
+        <p className="member-page__links">
           <a
             href={member.linkedin}
             target="_blank"
@@ -46,24 +40,40 @@ function Member() {
           >
             <img src="/svg/linkedin.svg" alt="" width="28" height="28" />
           </a>
+          <a
+            href={member.github}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub"
+          >
+            <img src="/svg/github.svg" alt="" width="28" height="28" />
+          </a>
+        </p>
+      </aside>
+      <div className="member-content">
+        <section>
+          <h2>درباره من</h2>
+          <p>{member.bio}</p>
+        </section>
 
-      <section>
-        <h2>مهارت‌ها</h2>
-        <ul className="member-page__skills">
-          {member.skills.map((skill) => (
-            <li key={skill}>{skill}</li>
-          ))}
-        </ul>
-      </section>
+        <section>
+          <h2>مهارت‌ها</h2>
+          <ul className="member-page__skills">
+            {member.skills.map((skill) => (
+              <li key={skill}>{skill}</li>
+            ))}
+          </ul>
+        </section>
 
-      <section>
-        <h2>تحصیلات و سوابق</h2>
-        <ul className="member-page__education">
-          {member.education.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      </section>
+        <section>
+          <h2>تحصیلات و سوابق</h2>
+          <ul className="member-page__education">
+            {member.education.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </section>
+      </div>
     </main>
   );
 }
