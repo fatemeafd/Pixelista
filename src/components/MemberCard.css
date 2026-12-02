@@ -21,10 +21,23 @@
   display: block;
 }
 
-.member-card h2 {
-  margin: 0.25rem 0 0;
+.member-card__identity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: inherit;
+  cursor: pointer;
+}
+
+.member-card__identity h2 {
+  margin: 0;
   color: var(--color-brown-dark);
   font-size: 1.15rem;
+}
+
+.member-card__identity:hover h2 {
+  color: var(--color-brown);
 }
 
 .member-role {

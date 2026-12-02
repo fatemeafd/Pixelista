@@ -9,17 +9,23 @@ type MemberCardProps = {
 function MemberCard({ member }: MemberCardProps) {
   return (
     <article className="member-card">
-      <img className="member-avatar" src={member.image} alt={member.name} />
-      <h2>{member.name}</h2>
+      <Link to={`/team/${member.slug}`} className="member-card__identity">
+        <img className="member-avatar" src={member.image} alt={member.name} />
+        <h2>{member.name}</h2>
+      </Link>
+
       <p className="member-role">{member.role}</p>
+
       <ul className="member-skills">
         {member.skills.map((skill) => (
           <li key={skill}>{skill}</li>
         ))}
       </ul>
+
       <Link className="member-link" to={`/team/${member.slug}`}>
         رزومه
       </Link>
+
       <p className="member-card__links">
         <a
           href={member.github}
