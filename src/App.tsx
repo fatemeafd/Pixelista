@@ -8,11 +8,13 @@ import MemberPage from "./pages/MemberPage";
 import Team from "./pages/Team";
 import Projects from "./pages/Projects";
 import ProjectDetails from "./pages/ProjectDetails";
+import CommandPalette from "./components/CommandPalette";
 
 function App() {
   return (
     <BrowserRouter>
       <Header />
+      <CommandPalette />
       <Routes>
         <Route path="/team" element={<Team />} />
         <Route path="/team/:slug" element={<Member />} />

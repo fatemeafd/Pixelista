@@ -1,0 +1,90 @@
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { KeyboardEvent, MouseEvent } from "react";
+import { useNavigate } from "react-router-dom";
+import { searchCommands } from "../utils/commandItems";
+import "./CommandPalette.css";
+
+function CommandPalette() {
+  const [query, setQuery] = useState("");
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const navigate = useNavigate();
+  const results = searchCommands(query);
+
+  const openPalette = useCallback(() => {
+    const dialog = dialogRef.current;
+    if (!dialog || dialog.open) return;
+    setQuery("");
+    dialog.showModal();
+    inputRef.current?.focus();
+  }, []);
+
+  useEffect(() => {
+    function handleShortcut(event: globalThis.KeyboardEvent) {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        openPalette();
+      }
+    }
+
+    window.addEventListener("keydown", handleShortcut);
+    return () => window.removeEventListener("keydown", handleShortcut);
+  }, [openPalette]);
+
+  function selectCommand(path: string) {
+    dialogRef.current?.close();
+    navigate(path);
+  }
+
+  function handleKeys(event: KeyboardEvent<HTMLDialogElement>) {
+    if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+    const buttons = Array.from(
+      dialogRef.current?.querySelectorAll<HTMLButtonElement>("[data-command]") ?? []
+    );
+    if (!buttons.length) return;
+    event.preventDefault();
+    const index = buttons.findIndex((button) => button === document.activeElement);
+    const next = event.key === "ArrowDown" ? index + 1 : index - 1;
+    if (next < 0 && index === 0) inputRef.current?.focus();
+    else buttons[(next + buttons.length) % buttons.length]?.focus();
+  }
+
+  function handleBackdrop(event: MouseEvent<HTMLDialogElement>) {
+    if (event.target === event.currentTarget) dialogRef.current?.close();
+  }
+
+  return (
+    <div className="command-palette-trigger" dir="rtl">
+      <button type="button" onClick={openPalette} aria-haspopup="dialog">
+        جستجوی سریع <kbd>Ctrl + K</kbd>
+      </button>
+      <dialog ref={dialogRef} className="command-palette" aria-label="جستجوی سریع"
+        onKeyDown={handleKeys} onClick={handleBackdrop}>
+        <div className="command-palette__content">
+          <h2>جستجوی سریع</h2>
+          <input ref={inputRef} type="search" dir="auto" aria-label="جستجو"
+            placeholder="جستجوی پروژه‌ها، اعضا و صفحات…" value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            onKeyDown={(event) => {
+              if (event.key === "Enter" && results[0]) selectCommand(results[0].path);
+            }} />
+          <div className="command-palette__results">
+            {results.map((item) => (
+              <button key={item.id} type="button" data-command
+                onClick={() => selectCommand(item.path)}>
+                <span dir="auto">{item.title}</span>
+                <small>{item.category}</small>
+              </button>
+            ))}
+            {!results.length && <p role="status">نتیجه‌ای یافت نشد.</p>}
+          </div>
+          <button type="button" onClick={() => dialogRef.current?.close()}>
+            بستن (Esc)
+          </button>
+        </div>
+      </dialog>
+    </div>
+  );
+}
+
+export default CommandPalette;

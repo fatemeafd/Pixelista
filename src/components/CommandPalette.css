@@ -1,0 +1,94 @@
+.command-palette-trigger {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem 0;
+}
+
+.command-palette-trigger button,
+.command-palette button {
+  font: inherit;
+  cursor: pointer;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+}
+
+.command-palette-trigger kbd {
+  display: inline-block;
+  direction: ltr;
+  margin-inline-start: 0.5rem;
+  font-size: 0.75rem;
+}
+
+.command-palette {
+  width: min(560px, calc(100% - 2rem));
+  max-height: 85dvh;
+  padding: 0;
+  background: var(--surface);
+  color: var(--text);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+}
+
+.command-palette::backdrop {
+  background: rgb(0 0 0 / 45%);
+}
+
+.command-palette__content {
+  padding: 1rem;
+}
+
+.command-palette h2 {
+  margin: 0 0 1rem;
+  color: var(--color-brown-dark);
+}
+
+.command-palette input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.command-palette input:placeholder-shown {
+  direction: rtl;
+  text-align: right;
+}
+
+.command-palette__results {
+  display: grid;
+  gap: 0.4rem;
+  max-height: 45dvh;
+  overflow-y: auto;
+  margin: 1rem 0;
+}
+
+.command-palette__results button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.command-palette__results small {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.command-palette button:hover,
+.command-palette button:focus-visible {
+  background: var(--color-sage);
+}
+
+.command-palette :focus-visible,
+.command-palette-trigger :focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: 2px;
+}
