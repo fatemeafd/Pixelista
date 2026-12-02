@@ -86,3 +86,9 @@ header {
     display: flex;
   }
 }
+.nav a.active {
+  color: var(--color-brown-dark);
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-brown);
+  padding-bottom: 0.15rem;
+}

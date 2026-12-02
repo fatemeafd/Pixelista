@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import "./Header.css";
 
 function Header() {
@@ -29,18 +29,18 @@ function Header() {
       </div>
 
       <nav className={open ? "nav nav--open" : "nav"}>
-        <Link to="/" onClick={closeMenu}>
+        <NavLink to="/" end onClick={closeMenu}>
           خانه
-        </Link>
-        <Link to="/team" onClick={closeMenu}>
+        </NavLink>
+        <NavLink to="/team" onClick={closeMenu}>
           اعضا
-        </Link>
-        <Link to="/projects" onClick={closeMenu}>
+        </NavLink>
+        <NavLink to="/projects" onClick={closeMenu}>
           پروژه‌ها
-        </Link>
-        <Link to="/blog" onClick={closeMenu}>
+        </NavLink>
+        <NavLink to="/blog" onClick={closeMenu}>
           وبلاگ
-        </Link>
+        </NavLink>
       </nav>
     </header>
   );
