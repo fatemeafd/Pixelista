@@ -17,7 +17,7 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
           id="project-search"
           type="search"
           value={filters.q}
-          placeholder="نام پروژه یا تکنولوژی..."
+          placeholder="نام پروژه، عضو تیم یا تکنولوژی..."
           onChange={(e) => onChange({ ...filters, q: e.target.value })}
         />
       </div>
@@ -29,6 +29,12 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
           onChange={(e) => onChange({ ...filters, member: e.target.value })}
         >
           <option value="">همه اعضا</option>
+          {filters.member &&
+            !members.some((member) => member.slug === filters.member) && (
+              <option value={filters.member}>
+                عضو نامعتبر: {filters.member}
+              </option>
+            )}
           {members.map((member) => (
             <option key={member.slug} value={member.slug}>
               {member.name}
@@ -44,6 +50,9 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
           onChange={(e) => onChange({ ...filters, tag: e.target.value })}
         >
           <option value="">همه برچسب‌ها</option>
+          {filters.tag && !tags.includes(filters.tag) && (
+            <option value={filters.tag}>برچسب نامعتبر: {filters.tag}</option>
+          )}
           {tags.map((tag) => (
             <option key={tag} value={tag}>
               {tag}

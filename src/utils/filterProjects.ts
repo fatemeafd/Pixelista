@@ -1,4 +1,6 @@
 import type { Project } from "../types/project";
+import { members } from "../data/members";
+import { normalizeText } from "./normalizeText";
 
 export type ProjectFilterValues = {
   q: string;
@@ -10,19 +12,34 @@ export function filterProjects(
   projects: Project[],
   filters: ProjectFilterValues
 ): Project[] {
-  const query = filters.q.trim().toLowerCase();
+  const query = normalizeText(filters.q);
+  const words = query.split(" ").filter(Boolean);
 
   return projects.filter((project) => {
-    const searchableText = [
-      project.title,
-      project.description,
-      ...project.tools,
-      ...project.tags,
-    ]
-      .join(" ")
-      .toLowerCase();
+    const builders = members.filter((member) =>
+      project.members.includes(member.slug)
+    );
 
-    const matchesSearch = searchableText.includes(query);
+    const searchableText = normalizeText(
+      [
+        project.title,
+        project.description,
+        project.problem,
+        project.solution,
+        project.lessonsLearned,
+        ...project.tools,
+        ...project.tags,
+        ...project.members,
+        ...builders.map((member) => member.name),
+      ].join(" ")
+    );
+
+    const compactText = searchableText.replace(/\s/g, "");
+    const compactQuery = query.replace(/\s/g, "");
+
+    const matchesSearch =
+      words.every((word) => searchableText.includes(word)) ||
+      compactText.includes(compactQuery);
 
     const matchesMember =
       !filters.member || project.members.includes(filters.member);
