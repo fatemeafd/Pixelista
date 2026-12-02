@@ -1,3 +1,35 @@
+@font-face {
+  font-family: Shabnam;
+  src: url("/fonts/shabnam/Shabnam-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Shabnam;
+  src: url("/fonts/shabnam/Shabnam-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Shabnam;
+  src: url("/fonts/shabnam/Shabnam.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Shabnam;
+  src: url("/fonts/shabnam/Shabnam-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --color-brown-dark: #582f0e;
   --color-brown: #7f4f24;
@@ -16,6 +48,7 @@
   --text-muted: var(--color-olive);
   --accent: var(--color-brown);
   --border: var(--color-sand);
+  --font: Shabnam, Tahoma, sans-serif;
 }
 
 * {
@@ -25,7 +58,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: system-ui, sans-serif;
+  font-family: var(--font);
   background: var(--bg);
   color: var(--text);
 }
