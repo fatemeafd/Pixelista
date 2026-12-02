@@ -3,7 +3,6 @@ import portfolio1 from "../assets/projects/portfolio1.jpg";
 import portfolio2 from "../assets/projects/portfolio2.jpg";
 import portfolio3 from "../assets/projects/portfolio3.jpg";
 import portfolio4 from "../assets/projects/portfolio4.jpg";
-import "./Projects.css";
 
 function Projects() {
   const projects = [
