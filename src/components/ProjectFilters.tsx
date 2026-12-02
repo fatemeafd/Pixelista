@@ -1,0 +1,65 @@
+import { members } from "../data/members";
+import type { ProjectFilterValues } from "../utils/filterProjects";
+import "./ProjectFilters.css";
+
+type ProjectFiltersProps = {
+  filters: ProjectFilterValues;
+  tags: string[];
+  onChange: (filters: ProjectFilterValues) => void;
+};
+
+function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
+  return (
+    <section className="project-filters" aria-label="فیلتر پروژه‌ها">
+      <div className="project-filters__field">
+        <label htmlFor="project-search">جستجو</label>
+        <input
+          id="project-search"
+          type="search"
+          value={filters.q}
+          placeholder="نام پروژه یا تکنولوژی..."
+          onChange={(e) => onChange({ ...filters, q: e.target.value })}
+        />
+      </div>
+      <div className="project-filters__field">
+        <label htmlFor="project-member">عضو تیم</label>
+        <select
+          id="project-member"
+          value={filters.member}
+          onChange={(e) => onChange({ ...filters, member: e.target.value })}
+        >
+          <option value="">همه اعضا</option>
+          {members.map((member) => (
+            <option key={member.slug} value={member.slug}>
+              {member.name}
+            </option>
+          ))}
+        </select>
+      </div>
+      <div className="project-filters__field">
+        <label htmlFor="project-tag">برچسب</label>
+        <select
+          id="project-tag"
+          value={filters.tag}
+          onChange={(e) => onChange({ ...filters, tag: e.target.value })}
+        >
+          <option value="">همه برچسب‌ها</option>
+          {tags.map((tag) => (
+            <option key={tag} value={tag}>
+              {tag}
+            </option>
+          ))}
+        </select>
+      </div>
+      <button
+        type="button"
+        className="project-filters__clear"
+        onClick={() => onChange({ q: "", member: "", tag: "" })}
+      >
+        پاک کردن فیلترها
+      </button>
+    </section>
+  );
+}
+
+export default ProjectFilters;
