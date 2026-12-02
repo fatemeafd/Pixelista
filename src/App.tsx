@@ -7,6 +7,7 @@ import BlogPost from "./pages/BlogPost";
 import MemberPage from "./pages/MemberPage";
 import Team from "./pages/Team";
 import Projects from "./pages/Projects";
+import ProjectDetails from "./pages/ProjectDetails";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/team" element={<Team />} />
         <Route path="/team/:slug" element={<Member />} />
         <Route path="/projects" element={<Projects />} />
+        <Route path="/projects/:id" element={<ProjectDetails />} />
       </Routes>
       <Footer />
       <div className="app">

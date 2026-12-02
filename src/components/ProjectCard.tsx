@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import type { Project } from "../types/project";
 import { members } from "../data/members";
 import "./ProjectCard.css";
@@ -11,6 +11,7 @@ function ProjectCard({ project }: ProjectCardProps) {
   const builders = members.filter((member) =>
     project.members.includes(member.slug)
   );
+  const location = useLocation();
 
   return (
     <article className="project-card">
@@ -40,7 +41,7 @@ function ProjectCard({ project }: ProjectCardProps) {
 
       <Link
         className="project-card__link"
-        to={`/projects/${project.id}`}
+        to={`/projects/${project.id}${location.search}`}
         aria-label={`مشاهده جزئیات ${project.title}`}
       >
         مشاهده جزئیات
