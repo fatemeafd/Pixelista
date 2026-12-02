@@ -25,7 +25,7 @@ export const members: Member[] = [
     education: [
       "CS50x · Harvard University (2023)",
       "Introduction to Algorithm and Programming · MFT (Tehran Institute of Technology) (2023)",
-      "SQL Fundamentals · Snapp! Grocery",
+      "SQL Fundamentals · Snapp! Market",
       "HTML & CSS (Web Design I) · MFT (Tehran Institute of Technology) (2025)",
       "Responsive & Bootstrap (Web Design II) · MFT (Tehran Institute of Technology) (2025–2026)",
       "JavaScript (Web Design III) · MFT (Tehran Institute of Technology) (2026)",
