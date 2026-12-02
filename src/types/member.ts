@@ -4,4 +4,9 @@ export type Member = {
   role: string;
   skills: string[];
   image: string;
+  bio: string;
+  github: string;
+  linkedin: string;
+  resume: string;
+  education: string[];
 };
