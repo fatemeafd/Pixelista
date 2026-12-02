@@ -1,17 +1,18 @@
+import { Link } from "react-router-dom";
 import "./Header.css";
 
 function Header() {
   return (
     <header>
-      <a href="/" className="brand">
+      <Link to="/" className="brand">
         <img src="/logo.svg" alt="Pixelista" width="40" height="40" />
         <span>Pixelista</span>
-      </a>
+      </Link>
       <nav>
-        <a href="/">خانه</a>
-        <a href="/team">اعضا</a>
-        <a href="/projects">پروژه‌ها</a>
-        <a href="/blog">وبلاگ</a>
+        <Link to="/">خانه</Link>
+        <Link to="/team">اعضا</Link>
+        <Link to="/projects">پروژه‌ها</Link>
+        <Link to="/blog">وبلاگ</Link>
       </nav>
     </header>
   );

@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Fateme Ahmadifard — Resume</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 14mm 16mm;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: #1a1a1a;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 10.5pt;
+        line-height: 1.45;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      h1 {
+        margin: 0 0 4px;
+        font-size: 22pt;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .title {
+        margin: 0 0 10px;
+        color: #333;
+        font-size: 12pt;
+        font-weight: 500;
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        margin: 0 0 16px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid #222;
+        color: #333;
+        font-size: 9.5pt;
+      }
+
+      .contact a {
+        color: #1a1a1a;
+        text-decoration: none;
+      }
+
+      h2 {
+        margin: 16px 0 8px;
+        padding-bottom: 3px;
+        border-bottom: 1px solid #ccc;
+        font-size: 11pt;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+
+      .summary {
+        margin: 0;
+        color: #222;
+      }
+
+      .job {
+        margin: 0 0 12px;
+        break-inside: avoid;
+      }
+
+      .job-header {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        align-items: baseline;
+      }
+
+      .job-title {
+        margin: 0;
+        font-size: 11pt;
+        font-weight: 700;
+      }
+
+      .dates {
+        white-space: nowrap;
+        color: #444;
+        font-size: 9.5pt;
+      }
+
+      .company {
+        margin: 1px 0 6px;
+        color: #444;
+        font-size: 9.5pt;
+      }
+
+      .job p {
+        margin: 0 0 6px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+
+      li {
+        margin-bottom: 3px;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr;
+        gap: 18px;
+      }
+
+      .skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 16px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .skills li::before {
+        content: "• ";
+        color: #555;
+      }
+
+      .meta {
+        margin: 0 0 4px;
+      }
+
+      .meta strong {
+        font-weight: 650;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Fateme Ahmadifard</h1>
+      <p class="title">Software Test Engineer</p>
+      <div class="contact">
+        <span>Tehran, Iran</span>
+        <span>+98 910 983 9971</span>
+        <a href="mailto:fateme.ahmadifard1994@gmail.com"
+          >fateme.ahmadifard1994@gmail.com</a
+        >
+        <a href="https://www.linkedin.com/in/fateme-ahmadifard/"
+          >linkedin.com/in/fateme-ahmadifard</a
+        >
+        <a href="https://github.com/fatemeafd">github.com/fatemeafd</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p class="summary">
+        Software Test Engineer with experience in automation and performance
+        testing, focused on improving product quality and system reliability.
+        Skilled in Playwright, k6, and JavaScript/TypeScript, with a strong
+        background in manual and API testing. Brings a leadership-driven
+        mindset, strong ownership, and effective collaboration to engineering
+        teams.
+      </p>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <article class="job">
+        <div class="job-header">
+          <h3 class="job-title">Test Engineer</h3>
+          <span class="dates">Nov 2024 – Present</span>
+        </div>
+        <p class="company">Snapp Market · Tehran, Iran · 1 yr 9 mos</p>
+        <p>
+          Responsible for product quality through automation, performance, and
+          exploratory testing, while collaborating closely with development
+          teams.
+        </p>
+        <ul>
+          <li>
+            Designed and implemented automated UI test suites with Playwright to
+            increase regression coverage
+          </li>
+          <li>
+            Executed load and performance testing with k6 for critical user
+            flows and system stability
+          </li>
+          <li>
+            Developed and maintained test scripts in JavaScript and TypeScript
+          </li>
+          <li>
+            Performed API testing with Postman and Swagger to validate
+            service-level behavior
+          </li>
+          <li>
+            Applied ISTQB-based practices for test design, execution, and defect
+            management
+          </li>
+          <li>
+            Used SQL queries to validate backend data consistency
+          </li>
+          <li>
+            Collaborated with developers and product teams to identify, report,
+            and track defects
+          </li>
+          <li>
+            Integrated testing into the development lifecycle to improve release
+            quality and reduce production issues
+          </li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-header">
+          <h3 class="job-title">Quality Assurance Expert</h3>
+          <span class="dates">Oct 2022 – Nov 2024</span>
+        </div>
+        <p class="company">Snapp Market · Tehran, Iran · 2 yrs</p>
+        <ul>
+          <li>
+            Designed and executed manual test cases based on product
+            requirements and user stories
+          </li>
+          <li>Conducted API testing using Postman and Swagger</li>
+          <li>
+            Applied ISTQB-based testing techniques for test design and defect
+            management
+          </li>
+          <li>Tracked and managed bugs using Jira and ClickUp</li>
+          <li>
+            Executed SQL queries to validate backend data consistency
+          </li>
+          <li>
+            Collaborated with cross-functional teams to ensure product quality
+            before release
+          </li>
+          <li>
+            Performed exploratory testing after feature releases and
+            integration testing across services
+          </li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-header">
+          <h3 class="job-title">Call Center Supervisor</h3>
+          <span class="dates">Mar 2021 – Sep 2022</span>
+        </div>
+        <p class="company">Snapp Market · Tehran, Iran · 1 yr 6 mos</p>
+        <p>
+          Focused on developing team capabilities, improving service quality,
+          and strengthening a customer-centric culture.
+        </p>
+        <ul>
+          <li>
+            Trained team members on soft and managerial skills including task
+            management, people management, active listening, and teamwork
+          </li>
+          <li>
+            Monitored and maintained call center KPIs to ensure consistent
+            service quality
+          </li>
+          <li>
+            Analyzed and implemented call center processes within CRM platforms
+          </li>
+          <li>
+            Defined, measured, and optimized OKRs aligned with business goals
+          </li>
+          <li>
+            Supported continuous improvement initiatives to enhance customer
+            experience
+          </li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job-header">
+          <h3 class="job-title">Call Center Supervisor</h3>
+          <span class="dates">Dec 2016 – Feb 2021</span>
+        </div>
+        <p class="company">Snappfood · Tehran, Iran · 4 yrs 1 mo</p>
+        <p>
+          Built and managed high-performance support teams while ensuring
+          operational excellence and customer satisfaction.
+        </p>
+        <ul>
+          <li>
+            Built, managed, and scaled call center teams with a focus on
+            performance and collaboration
+          </li>
+          <li>
+            Led inter-team coordination meetings to improve alignment and
+            service quality
+          </li>
+          <li>
+            Monitored key KPIs (SLA, AHT, CSAT, productivity)
+          </li>
+          <li>
+            Trained team members on CRM usage and operational workflows
+          </li>
+          <li>
+            Collaborated with project managers to document and improve processes
+            based on BPMN standards
+          </li>
+          <li>
+            Calculated workforce capacity based on workload and demand
+            forecasting; designed off-plans to optimize coverage
+          </li>
+          <li>
+            Defined, tracked, and analyzed OKRs for call center performance
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2>Education</h2>
+        <p class="meta">
+          <strong>Bachelor of Business / Commerce / Management</strong><br />
+          Payame Noor University · 2012 – 2016
+        </p>
+        <p class="meta"><strong>EMBA</strong></p>
+      </section>
+
+      <section>
+        <h2>Certificates</h2>
+        <p class="meta">
+          <strong>JavaScript (Web Design Course)</strong> · MFT · 2026
+        </p>
+        <p class="meta">
+          <strong>Algorithm &amp; Programming (Basic)</strong> · MFT · 2023
+        </p>
+      </section>
+    </div>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <ul class="skills">
+        <li>Test Automation (UI): Playwright</li>
+        <li>Performance &amp; Load Testing: k6</li>
+        <li>API Testing: Postman, Swagger</li>
+        <li>JavaScript / TypeScript</li>
+        <li>HTML / CSS</li>
+        <li>SQL (data validation)</li>
+        <li>Git</li>
+        <li>Jira / ClickUp</li>
+        <li>Manual &amp; Exploratory Testing</li>
+        <li>ISTQB-based Test Design</li>
+        <li>Defect Lifecycle Management</li>
+        <li>Python (basic)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <p class="meta">English — Upper Intermediate</p>
+    </section>
+  </body>
+</html>

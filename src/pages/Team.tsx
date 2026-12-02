@@ -1,18 +1,16 @@
+import MemberCard from "../components/MemberCard";
 import { members } from "../data/members";
+import "./Team.css";
 
 function Team() {
   return (
-    <main>
+    <main className="team-page">
       <h1>اعضای تیم</h1>
-      <ul>
+      <div className="team-grid">
         {members.map((member) => (
-          <li key={member.slug}>
-            <h2>{member.name}</h2>
-            <p>{member.role}</p>
-            <p>{member.skills.join(" · ")}</p>
-          </li>
+          <MemberCard key={member.slug} member={member} />
         ))}
-      </ul>
+      </div>
     </main>
   );
 }
