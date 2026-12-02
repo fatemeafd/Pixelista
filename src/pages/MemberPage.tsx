@@ -83,7 +83,9 @@ function MemberPage() {
           <h2>مهارت‌ها</h2>
           <ul className="member-page__skills">
             {member.skills.map((skill) => (
-              <li key={skill}>{skill}</li>
+              <li key={skill} dir="auto">
+                {skill}
+              </li>
             ))}
           </ul>
         </section>
@@ -92,7 +94,9 @@ function MemberPage() {
           <h2>تحصیلات و سوابق</h2>
           <ul className="member-page__education">
             {member.education.map((item) => (
-              <li key={item}>{item}</li>
+              <li key={item} dir="auto">
+                {item}
+              </li>
             ))}
           </ul>
         </section>
