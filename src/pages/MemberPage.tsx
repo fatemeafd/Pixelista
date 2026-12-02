@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { members } from "../data/members";
 import "./MemberPage.css";
@@ -5,6 +6,7 @@ import "./MemberPage.css";
 function MemberPage() {
   const { slug } = useParams();
   const member = members.find((item) => item.slug === slug);
+  const [emailMessage, setEmailMessage] = useState("");
 
   if (!member) {
     return (
@@ -14,6 +16,20 @@ function MemberPage() {
         <Link to="/team">بازگشت به اعضای تیم</Link>
       </main>
     );
+  }
+
+  const currentMember = member;
+
+  async function copyEmail() {
+    if (!currentMember.email) {
+      setEmailMessage("ایمیل ندارد");
+      setTimeout(() => setEmailMessage(""), 2000);
+      return;
+    }
+
+    await navigator.clipboard.writeText(currentMember.email);
+    setEmailMessage("ایمیل کپی شد");
+    setTimeout(() => setEmailMessage(""), 2000);
   }
 
   return (
@@ -32,9 +48,9 @@ function MemberPage() {
         </a>
 
         <p className="member-page__links">
-          <a href={`mailto:${member.email}`} aria-label="Email">
+          <button type="button" onClick={copyEmail} aria-label="کپی ایمیل">
             <img src="/svg/email.svg" alt="" width="28" height="28" />
-          </a>
+          </button>
           <a
             href={member.linkedin}
             target="_blank"
@@ -52,7 +68,12 @@ function MemberPage() {
             <img src="/svg/github.svg" alt="" width="28" height="28" />
           </a>
         </p>
+
+        {emailMessage && (
+          <span className="member-page__email-msg">{emailMessage}</span>
+        )}
       </aside>
+
       <div className="member-content">
         <section>
           <h2>درباره من</h2>
