@@ -20,6 +20,10 @@ header {
   font-size: 1.15rem;
 }
 
+.brand span {
+  padding-top: 0.35rem;
+}
+
 .brand img {
   display: block;
   image-rendering: pixelated;
