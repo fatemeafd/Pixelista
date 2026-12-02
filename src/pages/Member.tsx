@@ -30,20 +30,22 @@ function Member() {
         دانلود رزومه (PDF) ⬇
       </a>
 
-      <p className="member-page__links">
-        <a href={member.github} target="_blank" rel="noreferrer">
-          GitHub
-        </a>
-        {" · "}
-        <a href={member.linkedin} target="_blank" rel="noreferrer">
-          LinkedIn
-        </a>
-      </p>
-
-      <section>
-        <h2>درباره من</h2>
-        <p>{member.bio}</p>
-      </section>
+          <a
+            href={member.github}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub"
+          >
+            <img src="/svg/github.svg" alt="" width="28" height="28" />
+          </a>
+          <a
+            href={member.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn"
+          >
+            <img src="/svg/linkedin.svg" alt="" width="28" height="28" />
+          </a>
 
       <section>
         <h2>مهارت‌ها</h2>

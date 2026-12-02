@@ -13,7 +13,7 @@ function Header() {
     <header>
       <div className="header__top">
         <Link to="/" className="brand" onClick={closeMenu}>
-          <img src="/logo.svg" alt="Pixelista" width="40" height="40" />
+          <img src="/svg/logo.svg" alt="Pixelista" width="40" height="40" />
           <span>Pixelista</span>
         </Link>
 
