@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
-import { posts } from "../data/posts";
 import { members } from "../data/members";
+import { posts } from "../data/posts";
 import "./BlogPost.css";
 
 function BlogPost() {
@@ -17,13 +17,9 @@ function BlogPost() {
     );
   }
 
-  const author = members.find(
-    (member) => member.slug === post.authorSlug
-  );
+  const author = members.find((member) => member.slug === post.authorSlug);
 
-  const otherPosts = posts.filter(
-    (item) => item.slug !== post.slug
-  );
+  const otherPosts = posts.filter((item) => item.slug !== post.slug);
 
   const wordCount = post.content.trim().split(/\s+/).length;
   const readingTime = Math.max(1, Math.ceil(wordCount / 200));
@@ -41,9 +37,7 @@ function BlogPost() {
 
         <div className="blog-post-info">
           {author ? (
-            <Link to={`/team/${author.slug}`}>
-              {author.name}
-            </Link>
+            <Link to={`/team/${author.slug}`}>{author.name}</Link>
           ) : (
             <span>{post.authorSlug}</span>
           )}
@@ -54,15 +48,13 @@ function BlogPost() {
 
         <div className="blog-post-tags">
           {post.tags.map((tag) => (
-           <span className="blog-card-tag" key={tag}>
-           {tag}
-           </span>
-           ))}
+            <span className="blog-post-tag" key={tag}>
+              {tag}
+            </span>
+          ))}
         </div>
 
-        <div className="blog-post-content">
-          {post.content}
-        </div>
+        <div className="blog-post-content">{post.content}</div>
       </article>
 
       <section className="other-posts">
@@ -71,14 +63,11 @@ function BlogPost() {
         <div className="other-posts-list">
           {otherPosts.map((item) => {
             const itemAuthor = members.find(
-              (member) => member.slug === item.authorSlug
+              (member) => member.slug === item.authorSlug,
             );
 
             return (
-              <Link
-                key={item.slug}
-                to={`/blog/${item.slug}`}
-              >
+              <Link key={item.slug} to={`/blog/${item.slug}`}>
                 {item.title} · {itemAuthor?.name || "نویسنده"}
               </Link>
             );
