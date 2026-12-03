@@ -40,6 +40,13 @@ export const members: Member[] = [
         summary: "سایت تیم Pixelista",
       },
     ],
+    posts: [
+      {
+        slug: "why-testing-matters",
+        title: "چرا تست اتوماسیون مهم است",
+        date: "۸ آذر",
+      },
+    ],
   },
   {
     slug: "Elena",
@@ -54,6 +61,7 @@ export const members: Member[] = [
     education: [],
     email: "",
     projects: [],
+    posts: [],
   },
   {
     slug: "Kimia",
@@ -68,6 +76,7 @@ export const members: Member[] = [
     education: [],
     email: "",
     projects: [],
+    posts: [],
   },
   {
     slug: "Vania",
@@ -82,5 +91,6 @@ export const members: Member[] = [
     education: [],
     email: "",
     projects: [],
+    posts: [],
   },
 ];

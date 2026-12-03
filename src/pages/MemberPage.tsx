@@ -119,6 +119,21 @@ function MemberPage() {
             </ul>
           )}
         </section>
+        <section className="member-page__posts">
+          <h2>نوشته‌ها</h2>
+          {member.posts.length === 0 ? (
+            <p className="member-page__empty">هنوز نوشته‌ای ثبت نشده.</p>
+          ) : (
+            <ul className="member-page__post-list">
+              {member.posts.map((post) => (
+                <li key={post.slug} className="member-page__post-card">
+                  <Link to={`/blog/${post.slug}`}>{post.title}</Link>
+                  <span className="member-page__post-date">{post.date}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
       </div>
     </main>
   );
