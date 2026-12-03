@@ -9,4 +9,19 @@ export type Member = {
   linkedin: string;
   resume: string;
   education: string[];
+  email: string;
+  projects: MemberProject[];
+  posts: MemberPost[];
+};
+
+export type MemberProject = {
+  id: string;
+  title: string;
+  summary: string;
+};
+
+export type MemberPost = {
+  slug: string;
+  title: string;
+  date: string;
 };

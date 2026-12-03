@@ -3,8 +3,8 @@ import type { Member } from "../types/member";
 export const members: Member[] = [
   {
     slug: "fateme",
-    name: "فاطمه احمدی‌فرد",
-    role: "مهندس تست نرم‌افزار ",
+    name: "فاطمه احمدی‌ فرد",
+    role: "مهندس تست نرم افزار",
     skills: [
       "HTML",
       "CSS",
@@ -18,19 +18,34 @@ export const members: Member[] = [
       "SQL",
     ],
     image: "/members/fateme.jpg",
-    bio: "مهندس تست نرم‌افزار با تجربه در حوزه تست اتوماسیون و تست عملکرد، با تمرکز بر ارتقای کیفیت محصول و افزایش پایداری سیستم‌ها. مسلط به ابزارهای Playwright و k6 و زبان‌های JavaScript و TypeScript و React، همراه با تجربه در تست‌های دستی و API. برخوردار از ذهنیت تحلیلی، روحیه رهبری، مسئولیت‌پذیری بالا و توانایی همکاری مؤثر با تیم‌های مهندسی، با علاقه‌مندی به توسعه مهارت‌های مهندسی نرم‌افزار.",
+    bio: "مهندس تست نرم  ‌افزار با تجربه در حوزه تست اتوماسیون و تست عملکرد، با تمرکز بر ارتقای کیفیت محصول و افزایش پایداری سیستم‌ها. مسلط به ابزارهای Playwright و k6 و زبان‌های JavaScript و TypeScript و React، همراه با تجربه در تست‌های دستی و API. برخوردار از ذهنیت تحلیلی، روحیه رهبری، مسئولیت‌پذیری بالا و توانایی همکاری مؤثر با تیم‌های مهندسی، با علاقه‌مندی به توسعه مهارت‌های مهندسی نرم افزار.",
     github: "https://github.com/fatemeafd",
     linkedin: "https://www.linkedin.com/in/fateme-ahmadifard/",
     resume: "#",
     education: [
       "CS50x · Harvard University (2023)",
       "Introduction to Algorithm and Programming · MFT (Tehran Institute of Technology) (2023)",
-      "SQL Fundamentals · Snapp! Grocery",
+      "SQL Fundamentals · Snapp! Market",
       "HTML & CSS (Web Design I) · MFT (Tehran Institute of Technology) (2025)",
       "Responsive & Bootstrap (Web Design II) · MFT (Tehran Institute of Technology) (2025–2026)",
       "JavaScript (Web Design III) · MFT (Tehran Institute of Technology) (2026)",
       "Git & GitHub · MCI Academy (2026)",
       "Front-end Bootcamp · MCI (2026)",
+    ],
+    email: "fateme.ahmadifard1994@gmail.com",
+    projects: [
+      {
+        id: "team-site",
+        title: "سایت تیم",
+        summary: "سایت تیم Pixelista",
+      },
+    ],
+    posts: [
+      {
+        slug: "why-testing-matters",
+        title: "چرا تست اتوماسیون مهم است",
+        date: "۸ آذر",
+      },
     ],
   },
   {
@@ -44,6 +59,9 @@ export const members: Member[] = [
     linkedin: "",
     resume: "",
     education: [],
+    email: "",
+    projects: [],
+    posts: [],
   },
   {
     slug: "kimia",
@@ -56,6 +74,9 @@ export const members: Member[] = [
     linkedin: "",
     resume: "",
     education: [],
+    email: "",
+    projects: [],
+    posts: [],
   },
   {
     slug: "vania",
@@ -68,5 +89,8 @@ export const members: Member[] = [
     linkedin: "",
     resume: "",
     education: [],
+    email: "",
+    projects: [],
+    posts: [],
   },
 ];
