@@ -6,14 +6,14 @@ function Footer() {
       <p>Pixelista © ۱۴۰۵</p>
       <p>
         <a
-          href="https://github.com/fatemeafd/Final-bootcamp-project"
+          href="https://github.com/fatemeafd/Pixelista"
           target="_blank"
           rel="noreferrer"
         >
           GitHub
         </a>
         {" · "}
-        تیم کامل
+        Pixelista
       </p>
     </footer>
   );

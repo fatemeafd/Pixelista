@@ -1,18 +1,23 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import "./App.css";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
-import Member from "./pages/Member";
+import MemberPage from "./pages/MemberPage";
 import Team from "./pages/Team";
 
 function App() {
   return (
     <BrowserRouter>
-      <Header />
-      <Routes>
-        <Route path="/team" element={<Team />} />
-        <Route path="/team/:slug" element={<Member />} />
-      </Routes>
-      <Footer />
+      <div className="app">
+        <Header />
+        <div className="app__content">
+          <Routes>
+            <Route path="/team" element={<Team />} />
+            <Route path="/team/:slug" element={<MemberPage />} />
+          </Routes>
+        </div>
+        <Footer />
+      </div>
     </BrowserRouter>
   );
 }

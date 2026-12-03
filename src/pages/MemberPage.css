@@ -1,0 +1,237 @@
+.member-page {
+  max-width: 1100px;
+  width: calc(100% - 2rem);
+  margin: 1.5rem auto;
+  padding: 2rem 1.75rem;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 16px;
+}
+
+.member-page__avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 3px solid var(--color-tan);
+}
+
+.member-page h1 {
+  margin: 0.75rem 0 0.25rem;
+  color: var(--color-brown-dark);
+}
+
+.member-page__role {
+  margin: 0 0 1rem;
+  color: var(--text-muted);
+}
+
+.member-page__resume {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background: var(--color-brown);
+  color: var(--surface);
+}
+
+.member-page__resume:hover {
+  background: var(--color-brown-dark);
+  color: var(--surface);
+}
+
+.member-page__links button {
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.member-page__links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+  justify-content: center;
+}
+
+.member-page__links a {
+  display: inline-flex;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+
+.member-page__links a:hover {
+  opacity: 1;
+}
+
+.member-page__links img {
+  display: block;
+  width: 28px;
+  height: 28px;
+}
+
+.member-page__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.member-page__skills li {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--color-sage);
+  color: var(--color-forest);
+}
+
+.member-page__education {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.member-page__education li {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  text-align: start;
+}
+
+.member-page {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.member-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.member-page__projects h2 {
+  margin: 0 0 1rem;
+  color: var(--color-brown-dark);
+}
+
+.member-page__empty {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.member-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.member-content section h2 {
+  margin: 0 0 0.85rem;
+  color: var(--color-brown-dark);
+}
+
+.member-page__project-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.member-page__project-card {
+  background: #fffef8;
+  border: 1px solid var(--color-tan);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.member-page__project-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--color-sand),
+    var(--color-sand) 6px,
+    var(--color-sage) 6px,
+    var(--color-sage) 12px
+  );
+}
+
+.member-page__project-card h3 {
+  margin: 0.25rem 0 0;
+  color: var(--color-brown-dark);
+  font-size: 1rem;
+}
+
+.member-page__project-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.member-page__post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.member-page__post-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-tan);
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.member-page__post-card a {
+  color: var(--color-brown-dark);
+  font-weight: 700;
+}
+
+.member-page__post-card a:hover {
+  color: var(--color-brown);
+}
+
+.member-page__post-date {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .member-page {
+    grid-template-columns: 1fr;
+  }
+
+  .member-page__project-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 980px) {
+  .member-page__project-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
