@@ -1,5 +1,7 @@
+
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import CommandPalette from "./CommandPalette";
 import "./Header.css";
 
 function Header() {
@@ -17,15 +19,19 @@ function Header() {
           <span>Pixelista</span>
         </Link>
 
-        <button
-          className="menu-btn"
-          type="button"
-          aria-label={open ? "بستن منو" : "باز کردن منو"}
-          aria-expanded={open}
-          onClick={() => setOpen(!open)}
-        >
-          {open ? "✕" : "☰"}
-        </button>
+        <div className="header__actions">
+          <CommandPalette />
+
+          <button
+            className="menu-btn"
+            type="button"
+            aria-label={open ? "بستن منو" : "باز کردن منو"}
+            aria-expanded={open}
+            onClick={() => setOpen(!open)}
+          >
+            {open ? "✕" : "☰"}
+          </button>
+        </div>
       </div>
 
       <nav className={open ? "nav nav--open" : "nav"}>

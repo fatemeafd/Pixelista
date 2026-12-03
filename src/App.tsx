@@ -8,7 +8,6 @@ import MemberPage from "./pages/MemberPage";
 import Team from "./pages/Team";
 import Projects from "./pages/Projects";
 import ProjectDetails from "./pages/ProjectDetails";
-import CommandPalette from "./components/CommandPalette";
 
 function App() {
   return (
