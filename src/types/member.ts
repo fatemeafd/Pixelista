@@ -10,4 +10,11 @@ export type Member = {
   resume: string;
   education: string[];
   email: string;
+  projects: MemberProject[];
+};
+
+export type MemberProject = {
+  id: string;
+  title: string;
+  summary: string;
 };

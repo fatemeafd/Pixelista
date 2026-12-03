@@ -100,6 +100,25 @@ function MemberPage() {
             ))}
           </ul>
         </section>
+        <section className="member-page__projects">
+          <h2>پروژه‌ها</h2>
+          {member.projects.length === 0 ? (
+            <p className="member-page__empty">هنوز پروژه‌ای ثبت نشده.</p>
+          ) : (
+            <ul className="member-page__project-list">
+              {member.projects.map((project) => (
+                <li key={project.id} className="member-page__project-card">
+                  <div
+                    className="member-page__project-thumb"
+                    aria-hidden="true"
+                  />
+                  <h3>{project.title}</h3>
+                  <p>{project.summary}</p>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
       </div>
     </main>
   );

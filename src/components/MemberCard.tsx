@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import type { Member } from "../types/member";
-import Toast from "./Toast";
 import "./MemberCard.css";
+import Toast from "./Toast";
 
 type MemberCardProps = {
   member: Member;
@@ -34,7 +34,9 @@ function MemberCard({ member }: MemberCardProps) {
 
       <ul className="member-skills">
         {member.skills.map((skill) => (
-          <li key={skill}>{skill}</li>
+          <li key={skill} dir="auto">
+            {skill}
+          </li>
         ))}
       </ul>
 
