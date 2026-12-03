@@ -7,7 +7,6 @@
   background: var(--surface);
   border: 2px solid var(--border);
   border-radius: 12px;
-  direction: rtl;
   text-align: start;
   min-width: 0;
   overflow-wrap: anywhere;
@@ -55,6 +54,22 @@
   margin: 0 0 0.4rem;
   color: var(--text-muted);
   font-size: 0.85rem;
+}
+
+.project-card__member-link {
+  color: var(--color-brown-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.project-card__member-link:hover {
+  color: var(--color-brown);
+}
+
+.project-card__member-link:focus-visible {
+  outline: 2px solid var(--color-brown-dark);
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
 .project-card__link {

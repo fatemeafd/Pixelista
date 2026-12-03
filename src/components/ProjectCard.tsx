@@ -1,3 +1,4 @@
+
 import { Link, useLocation } from "react-router-dom";
 import type { Project } from "../types/project";
 import { members } from "../data/members";
@@ -35,9 +36,22 @@ function ProjectCard({ project }: ProjectCardProps) {
         ))}
       </ul>
 
-      <p className="project-card__members">
-        اعضا: {builders.map((member) => member.name).join("، ")}
-      </p>
+      {builders.length > 0 && (
+        <p className="project-card__members">
+          اعضا:{" "}
+          {builders.map((member, index) => (
+            <span key={member.slug}>
+              {index > 0 && "، "}
+              <Link
+                className="project-card__member-link"
+                to={`/team/${member.slug}`}
+              >
+                {member.name}
+              </Link>
+            </span>
+          ))}
+        </p>
+      )}
 
       <Link
         className="project-card__link"
