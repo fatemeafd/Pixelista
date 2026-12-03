@@ -54,13 +54,6 @@
   margin-bottom: 1.5rem;
 }
 
-.blog-post-tags span {
-  background: var(--color-sage-light);
-  color: var(--color-forest);
-  padding: 0.3rem 0.8rem;
-  border-radius: 20px;
-  font-size: 0.8rem;
-}
 
 .blog-post-content {
   color: var(--text);

@@ -1,4 +1,3 @@
-
 import { Link, useParams } from "react-router-dom";
 import { posts } from "../data/posts";
 import { members } from "../data/members";
@@ -23,10 +22,7 @@ function BlogPost() {
   );
 
   const otherPosts = posts.filter(
-    (item) =>
-      item.slug &&
-      item.title &&
-      item.slug !== post.slug
+    (item) => item.slug !== post.slug
   );
 
   const wordCount = post.content.trim().split(/\s+/).length;
@@ -37,21 +33,19 @@ function BlogPost() {
       <div className="blog-post-breadcrumb">
         <Link to="/blog">وبلاگ</Link>
         <span>›</span>
-        <span>{post.tags[0] || "مقاله"}</span>
+        <span>{post.title}</span>
       </div>
 
       <article>
         <h1>{post.title}</h1>
 
         <div className="blog-post-info">
-          {author && author.resume && author.resume !== "#" ? (
-            <a href={author.resume} target="_blank" rel="noreferrer">
+          {author ? (
+            <Link to={`/team/${author.slug}`}>
               {author.name}
-            </a>
-          ) : (
-            <Link to={`/team/${post.authorSlug}`}>
-              {author?.name || "نویسنده"}
             </Link>
+          ) : (
+            <span>{post.authorSlug}</span>
           )}
 
           <span>{post.date}</span>
@@ -60,8 +54,10 @@ function BlogPost() {
 
         <div className="blog-post-tags">
           {post.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
+           <span className="blog-card-tag" key={tag}>
+           {tag}
+           </span>
+           ))}
         </div>
 
         <div className="blog-post-content">

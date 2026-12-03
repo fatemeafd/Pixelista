@@ -1,14 +1,14 @@
-
 import "./BlogCard.css";
 import type { Post } from "../types/post";
+import type { Member } from "../types/member";
 import { Link } from "react-router-dom";
 
 type BlogCardProps = {
   post: Post;
-  authorName: string;
+  author?: Member;
 };
 
-function BlogCard({ post, authorName }: BlogCardProps) {
+function BlogCard({ post, author }: BlogCardProps) {
   return (
     <article className="blog-card">
       <h2>
@@ -22,16 +22,22 @@ function BlogCard({ post, authorName }: BlogCardProps) {
       </p>
 
       <div className="blog-card-info">
-        <Link to={`/team/${post.authorSlug}`}>
-          {authorName}
-        </Link>
+        {author ? (
+          <Link to={`/team/${author.slug}`}>
+            {author.name}
+          </Link>
+        ) : (
+          <span>{post.authorSlug}</span>
+        )}
 
         <span>{post.date}</span>
 
         <div className="blog-card-tags">
           {post.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
+        <span className="blog-card-tag" key={tag}>
+          {tag}
+        </span>
+        ))}
         </div>
       </div>
     </article>

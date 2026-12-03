@@ -1,10 +1,8 @@
-
 .blog-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 1.5rem;
-  text-align: right;
   transition: border-color 0.2s ease;
 }
 
@@ -53,7 +51,7 @@
   gap: 0.5rem;
 }
 
-.blog-card-tags span {
+.blog-card-tag {
   background: var(--color-sage-light);
   color: var(--color-forest);
   padding: 0.25rem 0.7rem;
