@@ -1,0 +1,25 @@
+# AI Usage Log
+
+AI use is allowed in this project if it is recorded in this file.
+
+## Rules
+
+- Log every meaningful AI assist (code generation, rewrites, debugging, structure, docs).
+- Never put passwords, tokens, API keys, or `.env` contents in the assistant chat.
+- Keep entries short: tool, date, task, what you manually verified.
+
+## Template
+
+| Date       | Tool                 | Task                        | Manual check      |
+| ---------- | -------------------- | --------------------------- | ----------------- |
+| YYYY-MM-DD | Cursor / ChatGPT / … | What was created or changed | What you verified |
+
+## Entries
+
+| Date | Tool | Task | Manual check |
+| ---- | ---- | ---- | ------------ |
+| 2026-12-03 | Cursor | Sync `AGENT.md` routes with `App.tsx` (`/`, NotFound) | Compared to current `Routes` |
+| 2026-12-03 | Cursor | Style `MemberPage.css`: page shell, project grid/cards, post list/cards, responsive breakpoints | Checked MemberPage layout on desktop + mobile |
+| 2026-12-03 | Cursor | Fix header horizontal overflow on 320–344px (PR review) | Browser check at 320px; lint + build |
+| 2026-12-03 | Cursor | Add dir=auto + text-align:start for education list (PR review) | Checked MemberPage markup/CSS |
+| 2026-12-03 | Cursor | Add dir=auto on skill labels (PR review) | Checked MemberPage skills list |
