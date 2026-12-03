@@ -1,11 +1,14 @@
+
 import { projects } from "../data/projects";
 import { members } from "../data/members";
-import { normalizeText } from "./normalizeText";
+import { matchesSearch } from "./matchesSearch";
+
+export type CommandCategory = "صفحه" | "پروژه" | "عضو تیم";
 
 export type CommandItem = {
   id: string;
   title: string;
-  category: string;
+  category: CommandCategory;
   path: string;
   keywords: string[];
 };
@@ -25,7 +28,7 @@ export const commandItems: CommandItem[] = [
     path: "/team",
     keywords: ["team", "members", "اعضا"],
   },
-  ...projects.map((project) => ({
+  ...projects.map<CommandItem>((project) => ({
     id: `project-${project.id}`,
     title: project.title,
     category: "پروژه",
@@ -36,7 +39,7 @@ export const commandItems: CommandItem[] = [
       ...project.tools,
     ],
   })),
-  ...members.map((member) => ({
+  ...members.map<CommandItem>((member) => ({
     id: `member-${member.slug}`,
     title: member.name,
     category: "عضو تیم",
@@ -46,17 +49,10 @@ export const commandItems: CommandItem[] = [
 ];
 
 export function searchCommands(query: string): CommandItem[] {
-  const normalized = normalizeText(query);
-  const words = normalized.split(" ").filter(Boolean);
-
-  return commandItems.filter((item) => {
-    const text = normalizeText(
-      [item.title, item.category, ...item.keywords].join(" ")
-    );
-
-    return (
-      words.every((word) => text.includes(word)) ||
-      text.replace(/\s/g, "").includes(normalized.replace(/\s/g, ""))
-    );
-  });
+  return commandItems.filter((item) =>
+    matchesSearch(
+      [item.title, item.category, ...item.keywords].join(" "),
+      query
+    )
+  );
 }
