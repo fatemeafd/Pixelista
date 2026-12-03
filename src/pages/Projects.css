@@ -54,22 +54,3 @@
 .projects-page__empty p {
   color: var(--text-muted);
 }
-
-.projects-page__empty button {
-  padding: 0.6rem 1rem;
-  border: 0;
-  border-radius: 8px;
-  background: var(--accent);
-  color: var(--surface);
-  font: inherit;
-  cursor: pointer;
-}
-
-.projects-page__empty button:hover {
-  background: var(--color-brown-dark);
-}
-
-.projects-page__empty button:focus-visible {
-  outline: 2px solid var(--color-brown-dark);
-  outline-offset: 3px;
-}

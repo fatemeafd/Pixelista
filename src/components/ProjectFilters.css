@@ -47,8 +47,13 @@
   cursor: pointer;
 }
 
-.project-filters__clear:hover {
+.project-filters__clear:not(:disabled):hover {
   background: var(--color-brown-dark);
+}
+
+.project-filters__clear:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .project-filters input:focus-visible,

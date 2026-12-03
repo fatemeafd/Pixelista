@@ -48,10 +48,10 @@ function Projects() {
   const results = filterProjects(projects, filters);
 
   return (
-    <main className="projects-page" dir="rtl">
+    <main className="projects-page">
       <h1>پروژه‌ها</h1>
       <p className="projects-page__intro">
-        با پروژه‌ها و نمونه‌کارهای اعضای تیم پیکسلستا آشنا شوید.
+        با پروژه‌ها و نمونه‌کارهای اعضای تیم پیکسلیستا آشنا شوید.
       </p>
       <ProjectFilters filters={filters} tags={tags} onChange={updateFilters} />
       <p className="projects-page__count" role="status">
@@ -63,6 +63,7 @@ function Projects() {
           <p>عبارت جستجو یا فیلترها را تغییر دهید.</p>
           <button
             type="button"
+            className="project-filters__clear"
             onClick={() => updateFilters({ q: "", member: "", tag: "" })}
           >
             پاک کردن فیلترها

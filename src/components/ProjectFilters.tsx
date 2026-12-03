@@ -9,6 +9,8 @@ type ProjectFiltersProps = {
 };
 
 function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
+  const hasActiveFilters = Boolean(filters.q || filters.member || filters.tag);
+
   return (
     <section className="project-filters" aria-label="فیلتر پروژه‌ها">
       <div className="project-filters__field">
@@ -64,6 +66,7 @@ function ProjectFilters({ filters, tags, onChange }: ProjectFiltersProps) {
       <button
         type="button"
         className="project-filters__clear"
+        disabled={!hasActiveFilters}
         onClick={() => onChange({ q: "", member: "", tag: "" })}
       >
         پاک کردن فیلترها
