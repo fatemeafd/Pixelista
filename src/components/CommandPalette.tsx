@@ -6,6 +6,7 @@ import "./CommandPalette.css";
 
 function CommandPalette() {
   const [query, setQuery] = useState("");
+  const [isOpen, setIsOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
@@ -16,7 +17,11 @@ function CommandPalette() {
     if (!dialog || dialog.open) return;
     setQuery("");
     dialog.showModal();
-    inputRef.current?.focus();
+    setIsOpen(true);
+
+    requestAnimationFrame(() => {
+      if (dialog.open) inputRef.current?.focus();
+    });
   }, []);
 
   useEffect(() => {
@@ -39,11 +44,15 @@ function CommandPalette() {
   function handleKeys(event: KeyboardEvent<HTMLDialogElement>) {
     if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
     const buttons = Array.from(
-      dialogRef.current?.querySelectorAll<HTMLButtonElement>("[data-command]") ?? []
+      dialogRef.current?.querySelectorAll<HTMLButtonElement>(
+        "[data-command]",
+      ) ?? [],
     );
     if (!buttons.length) return;
     event.preventDefault();
-    const index = buttons.findIndex((button) => button === document.activeElement);
+    const index = buttons.findIndex(
+      (button) => button === document.activeElement,
+    );
     const next = event.key === "ArrowDown" ? index + 1 : index - 1;
     if (next < 0 && index === 0) inputRef.current?.focus();
     else buttons[(next + buttons.length) % buttons.length]?.focus();
@@ -54,24 +63,51 @@ function CommandPalette() {
   }
 
   return (
-    <div className="command-palette-trigger" dir="rtl">
-      <button type="button" onClick={openPalette} aria-haspopup="dialog">
-        جستجوی سریع <kbd>Ctrl + K</kbd>
+    <div className="command-palette-trigger">
+      <button
+        type="button"
+        onClick={openPalette}
+        aria-haspopup="dialog"
+        aria-expanded={isOpen}
+        aria-controls="command-palette-dialog"
+      >
+        جستجوی سریع{" "}
+        <kbd dir="ltr">
+          <span className="command-palette__mac-symbol">⌘</span>K / Ctrl+K
+        </kbd>
       </button>
-      <dialog ref={dialogRef} className="command-palette" aria-label="جستجوی سریع"
-        onKeyDown={handleKeys} onClick={handleBackdrop}>
+      <dialog
+        ref={dialogRef}
+        id="command-palette-dialog"
+        className="command-palette"
+        aria-label="جستجوی سریع"
+        onKeyDown={handleKeys}
+        onClick={handleBackdrop}
+        onClose={() => setIsOpen(false)}
+      >
         <div className="command-palette__content">
           <h2>جستجوی سریع</h2>
-          <input ref={inputRef} type="search" dir="auto" aria-label="جستجو"
-            placeholder="جستجوی پروژه‌ها، اعضا و صفحات…" value={query}
+          <input
+            ref={inputRef}
+            type="search"
+            dir="auto"
+            aria-label="جستجو"
+            placeholder="جستجوی پروژه‌ها، اعضا و صفحات…"
+            value={query}
             onChange={(event) => setQuery(event.target.value)}
             onKeyDown={(event) => {
-              if (event.key === "Enter" && results[0]) selectCommand(results[0].path);
-            }} />
+              if (event.key === "Enter" && results[0])
+                selectCommand(results[0].path);
+            }}
+          />
           <div className="command-palette__results">
             {results.map((item) => (
-              <button key={item.id} type="button" data-command
-                onClick={() => selectCommand(item.path)}>
+              <button
+                key={item.id}
+                type="button"
+                data-command
+                onClick={() => selectCommand(item.path)}
+              >
                 <span dir="auto">{item.title}</span>
                 <small>{item.category}</small>
               </button>
