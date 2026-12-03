@@ -8,6 +8,7 @@ import Home from "./pages/Home";
 import MemberPage from "./pages/MemberPage";
 import ProjectDetails from "./pages/ProjectDetails";
 import Projects from "./pages/Projects";
+import NotFound from "./pages/NotFound";
 import Team from "./pages/Team";
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
             <Route path="/projects/:id" element={<ProjectDetails />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/blog/:slug" element={<BlogPost />} />
+            <Route path="*" element={<NotFound />} />
           </Routes>
         </div>
         <Footer />
