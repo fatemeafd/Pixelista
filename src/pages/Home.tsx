@@ -32,7 +32,7 @@ function Home() {
   },
 ];
   return (
-    <main>
+    <main className="home-page">
       <section className="hero">
         <div className="hero-content">
            <h1>ما Pixelistas هستیم</h1>

@@ -1,17 +1,17 @@
-main {
+.home-page {
     color: var(--text);
     margin-top: 10px;
     padding: 50px 20px;
     text-align: center;
 }
 
-main h1 {
+.home-page h1 {
     color: var(--color-brown-dark);
     font-size: 36px;
     margin-bottom: 20px;
 }
 
-main p {
+.home-page p {
     font-size: 18px;
 }
 
@@ -41,7 +41,7 @@ main p {
     position: relative;
     border-radius: 20px;
     background: var(--surface);
-    box-shadow: 0 8px 25px rgba(87, 42, 94, 0.12);
+    box-shadow: 0 8px 25px color-mix(in srgb, var(--color-forest) 12%, transparent);
 }
 
 /* Team Image */
@@ -75,7 +75,7 @@ main p {
     left: 0;
     right: 0;
     z-index: 2;
-    color: #363044;
+    color: var(--text);
     padding: 16px;
     padding-top: 80px;
     text-align: center;
@@ -158,7 +158,7 @@ main p {
   background-color: var(--surface);
   padding: 25px;
   border-radius: 15px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--color-forest) 10%, transparent);
   transition: 0.3s;
   overflow: hidden;
 }
@@ -212,7 +212,7 @@ main p {
     font-size: 25px;
   }
 }
-main > h1 {
+.home-page > h1 {
   text-align: center;
   font-size: 42px;
   color: var(--color-brown-dark);
@@ -220,7 +220,7 @@ main > h1 {
   margin-bottom: 15px;
 }
 
-main > p {
+.home-page > p {
   text-align: center;
   font-size: 18px;
   color: var(--text-muted);
@@ -228,11 +228,11 @@ main > p {
 }
 
 @media (max-width: 600px) {
-  main > h1 {
+  .home-page > h1 {
     font-size: 28px;
   }
 
-  main > p {
+  .home-page > p {
     font-size: 15px;
   }
 }
