@@ -21,7 +21,7 @@ export const members: Member[] = [
     bio: "مهندس تست نرم  ‌افزار با تجربه در حوزه تست اتوماسیون و تست عملکرد، با تمرکز بر ارتقای کیفیت محصول و افزایش پایداری سیستم‌ها. مسلط به ابزارهای Playwright و k6 و زبان‌های JavaScript و TypeScript و React، همراه با تجربه در تست‌های دستی و API. برخوردار از ذهنیت تحلیلی، روحیه رهبری، مسئولیت‌پذیری بالا و توانایی همکاری مؤثر با تیم‌های مهندسی، با علاقه‌مندی به توسعه مهارت‌های مهندسی نرم افزار.",
     github: "https://github.com/fatemeafd",
     linkedin: "https://www.linkedin.com/in/fateme-ahmadifard/",
-    resume: "#",
+    resume: "/resumes/Fateme-Ahmadifard.pdf",
     education: [
       "CS50x · Harvard University (2023)",
       "Introduction to Algorithm and Programming · MFT (Tehran Institute of Technology) (2023)",
