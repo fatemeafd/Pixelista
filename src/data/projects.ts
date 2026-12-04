@@ -22,7 +22,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "React", "Teamwork", "Portfolio", "Testing"],
     lessonsLearned:
       "توسعه گروهی، مدیریت شاخه‌های Git، طراحی کامپوننت‌های قابل استفاده مجدد، مدیریت وضعیت در URL و آزمون نرم‌افزار",
-    members: ["Fateme", "Elena", "Kimia", "Vania"],
+    members: ["Fateme", "Elena", "kimia", "vania"],
     github: "https://github.com/fatemeafd/Pixelista",
   },
   {
@@ -154,7 +154,7 @@ export const projects: Project[] = [
     tools: [],
     tags: ["Frontend", "E-commerce"],
     lessonsLearned: "",
-    members: ["Kimia"],
+    members: ["kimia"],
   },
   {
     id: "vania-supermarket",
@@ -165,6 +165,6 @@ export const projects: Project[] = [
     tools: [],
     tags: ["Frontend", "E-commerce"],
     lessonsLearned: "",
-    members: ["Vania"],
+    members: ["vania"],
   },
 ];

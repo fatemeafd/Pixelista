@@ -31,7 +31,7 @@ const projects: Project[] = [
     description: "داشبورد مدیریت",
     tools: ["TypeScript", "CSS"],
     tags: ["Frontend", "Dashboard"],
-    members: ["Kimia", "Vania"],
+    members: ["kimia", "vania"],
   },
   {
     ...baseProject,
@@ -126,9 +126,8 @@ describe("filterProjects", () => {
   it("returns no results for invalid members", () => {
     expect(search({ member: "unknown" })).toEqual([]);
   });
-
   it("returns no results for incompatible filters", () => {
-    expect(search({ member: "Kimia", tag: "Testing" })).toEqual([]);
+    expect(search({ member: "kimia", tag: "Testing" })).toEqual([]);
   });
 
   it("ignores whitespace-only searches", () => {
