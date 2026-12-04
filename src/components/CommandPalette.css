@@ -1,5 +1,6 @@
 
 .command-palette-trigger {
+  position: relative;
   min-width: 0;
   margin: 0;
   padding: 0;
@@ -26,11 +27,34 @@
   background: var(--color-sage);
 }
 
-.command-palette-trigger kbd {
-  display: inline-block;
+.command-palette__shortcut {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 50%;
+  z-index: 30;
+  display: block;
   direction: ltr;
-  margin-inline-start: 0.5rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  background: var(--color-forest);
+  color: var(--surface);
   font-size: 0.75rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%) translateY(-0.15rem);
+  transition:
+    opacity 0.15s ease,
+    visibility 0.15s ease,
+    transform 0.15s ease;
+}
+
+.command-palette-trigger > button:hover + .command-palette__shortcut,
+.command-palette-trigger > button:focus-visible + .command-palette__shortcut {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
 }
 
 .command-palette__mac-symbol {
@@ -126,9 +150,40 @@
   flex-shrink: 0;
 }
 
-.command-palette__content > button {
+.command-palette__close {
+  position: relative;
   align-self: flex-start;
   flex-shrink: 0;
+}
+
+.command-palette__close-hint {
+  position: absolute;
+  bottom: calc(100% + 0.4rem);
+  left: 50%;
+  z-index: 30;
+  display: block;
+  direction: ltr;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  background: var(--color-forest);
+  color: var(--surface);
+  font-size: 0.75rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%) translateY(0.15rem);
+  transition:
+    opacity 0.15s ease,
+    visibility 0.15s ease,
+    transform 0.15s ease;
+}
+
+.command-palette__close > button:hover + .command-palette__close-hint,
+.command-palette__close > button:focus-visible + .command-palette__close-hint {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
 }
 
 .command-palette button:hover,
@@ -183,7 +238,7 @@
 }
 
 @media (max-width: 900px) {
-  .command-palette-trigger kbd {
+  .command-palette__shortcut {
     display: none;
   }
 }

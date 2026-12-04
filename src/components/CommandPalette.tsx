@@ -70,12 +70,13 @@ function CommandPalette() {
         aria-haspopup="dialog"
         aria-expanded={isOpen}
         aria-controls="command-palette-dialog"
+        aria-keyshortcuts="Meta+K Control+K"
       >
-        جستجوی سریع{" "}
-        <kbd dir="ltr">
-          <span className="command-palette__mac-symbol">⌘</span>K / Ctrl+K
-        </kbd>
+        جستجوی سریع
       </button>
+      <kbd dir="ltr" className="command-palette__shortcut" aria-hidden="true">
+        <span className="command-palette__mac-symbol">⌘</span>K / Ctrl+K
+      </kbd>
       <dialog
         ref={dialogRef}
         id="command-palette-dialog"
@@ -114,9 +115,18 @@ function CommandPalette() {
             ))}
             {!results.length && <p role="status">نتیجه‌ای یافت نشد.</p>}
           </div>
-          <button type="button" onClick={() => dialogRef.current?.close()}>
-            بستن (Esc)
-          </button>
+          <div className="command-palette__close">
+            <button
+              type="button"
+              onClick={() => dialogRef.current?.close()}
+              aria-keyshortcuts="Escape"
+            >
+              بستن
+            </button>
+            <kbd dir="ltr" className="command-palette__close-hint" aria-hidden="true">
+              Esc
+            </kbd>
+          </div>
         </div>
       </dialog>
     </div>
