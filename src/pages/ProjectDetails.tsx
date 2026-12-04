@@ -1,6 +1,7 @@
 import { Link, useLocation, useParams } from "react-router-dom";
 import { members } from "../data/members";
 import { projects } from "../data/projects";
+import NotFound from "./NotFound";
 import "./ProjectDetails.css";
 
 function ProjectDetails() {
@@ -11,13 +12,14 @@ function ProjectDetails() {
 
   if (!project) {
     return (
-      <main className="project-details project-details--not-found">
-        <h1>۴۰۴</h1>
-        <p>پروژه مورد نظر یافت نشد.</p>
-        <Link className="project-details__return" to={backUrl}>
-          بازگشت به پروژه‌ها
-        </Link>
-      </main>
+      <NotFound
+        title="پروژه پیدا نشد"
+        text="این پروژه وجود ندارد یا شناسه‌اش اشتباه است."
+        backTo={backUrl}
+        backLabel="بازگشت به پروژه‌ها"
+        secondaryTo="/"
+        secondaryLabel="بازگشت به خانه"
+      />
     );
   }
 

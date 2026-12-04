@@ -11,7 +11,16 @@ function MemberPage() {
   const [emailMessage, setEmailMessage] = useState("");
 
   if (!member) {
-    return <NotFound />;
+    return (
+      <NotFound
+        title="عضو پیدا نشد"
+        text="این عضو وجود ندارد یا آدرسش اشتباه است."
+        backTo="/team"
+        backLabel="اعضای تیم"
+        secondaryTo="/"
+        secondaryLabel="بازگشت به خانه"
+      />
+    );
   }
 
   const currentMember = member;

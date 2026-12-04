@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { members } from "../data/members";
 import { posts } from "../data/posts";
+import NotFound from "./NotFound";
 import "./BlogPost.css";
 
 function BlogPost() {
@@ -10,10 +11,14 @@ function BlogPost() {
 
   if (!post) {
     return (
-      <main className="blog-post-page">
-        <h1>مقاله پیدا نشد!</h1>
-        <Link to="/blog">بازگشت به وبلاگ</Link>
-      </main>
+      <NotFound
+        title="مقاله پیدا نشد"
+        text="این نوشته وجود ندارد یا آدرسش اشتباه است."
+        backTo="/blog"
+        backLabel="بازگشت به وبلاگ"
+        secondaryTo="/"
+        secondaryLabel="بازگشت به خانه"
+      />
     );
   }
 

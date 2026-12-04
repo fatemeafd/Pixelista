@@ -7,9 +7,10 @@ Team portfolio / resume site. React + TypeScript + Vite. Persian UI, RTL layout.
 - `npm run dev` → http://localhost:5173
 - `npm run build` → typecheck + production build
 - `npm run lint` → oxlint
+- `npm run test` → vitest
 - `npm run preview` → preview production build
 
-Before claiming work is done, run `npm run lint` and `npm run build` when practical.
+Before claiming work is done, run `npm run lint`, `npm run test` and `npm run build` when practical.
 
 ## Structure
 
@@ -26,7 +27,7 @@ Before claiming work is done, run `npm run lint` and `npm run build` when practi
 - Functional components with `default export`.
 - Styles: one CSS file per component/page; use `:root` variables from `src/index.css`.
 - Class names: simple / light BEM (e.g. `member-card`, `member-page__avatar`).
-- Routing with `react-router-dom`: `/` (Home), `/team`, `/team/:slug`, and `*` (NotFound).
+- Routing with `react-router-dom`: `/` (Home), `/team`, `/team/:slug`, `/projects`, `/projects/:id`, `/blog`, `/blog/:slug`, and `*` (NotFound).
 - UI copy stays Persian; keep the page RTL.
 - Strict TypeScript: no `any`, no `@ts-ignore`, no non-null assertions (`!`) unless strongly justified.
 - Do only what was asked; no broad refactors or new dependencies without approval.

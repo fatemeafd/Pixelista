@@ -23,3 +23,5 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-03 | Cursor | Fix header horizontal overflow on 320–344px (PR review) | Browser check at 320px; lint + build |
 | 2026-12-03 | Cursor | Add dir=auto + text-align:start for education list (PR review) | Checked MemberPage markup/CSS |
 | 2026-12-03 | Cursor | Add dir=auto on skill labels (PR review) | Checked MemberPage skills list |
+| 2026-12-04 | Cursor | Make `NotFound` accept title/text/back props; reuse in MemberPage, ProjectDetails, BlogPost | lint + build |
+| 2026-12-04 | Cursor | Update `AGENT.md`: add `npm run test` and full routes after main merge | Compared to `App.tsx` + `package.json` |
