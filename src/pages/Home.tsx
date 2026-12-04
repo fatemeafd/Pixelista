@@ -6,7 +6,6 @@ import project2 from "../assets/images/portfolio2.jpg";
 import project3 from "../assets/images/portfolio3.jpg";
 import project4 from "../assets/images/portfolio4.jpg";
 import "./Home.css";
-import Member from "./Member";
 
 function Home() {
 
@@ -36,7 +35,7 @@ function Home() {
     <main>
       <section className="hero">
         <div className="hero-content">
-           <h1>ما پیکسلیست ها هستیم</h1>
+           <h1>ما Pixelistas هستیم</h1>
            <p>
             ما یک تیم خلاق از طرحان و توسعه دهندگان هستیم <br /> که ایده های خود را با پروژه های جذاب تبدیل می کنیم
            </p>
