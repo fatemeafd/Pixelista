@@ -2,7 +2,7 @@ import type { Member } from "../types/member";
 
 export const members: Member[] = [
   {
-    slug: "Fateme",
+    slug: "fateme",
     name: "فاطمه احمدی‌ فرد",
     role: "مهندس تست نرم افزار",
     skills: [
@@ -74,7 +74,7 @@ export const members: Member[] = [
     ],
   },
   {
-    slug: "Elena",
+    slug: "elena",
     name: "النا مومنی",
     role: "توسعه‌دهنده جونیور فرانت‌اند",
     skills: ["HTML", "CSS", "JS", "TS", "React", "SQL Server", "UML"],
@@ -111,7 +111,7 @@ export const members: Member[] = [
     ],
   },
   {
-    slug: "Kimia",
+    slug: "kimia",
     name: "کیمیا راکعی",
     role: "",
     skills: ["React", "CSS"],
@@ -126,7 +126,7 @@ export const members: Member[] = [
     posts: [],
   },
   {
-    slug: "Vania",
+    slug: "vania",
     name: "وانیا قربانی",
     role: "",
     skills: ["React", "CSS"],

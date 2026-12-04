@@ -111,22 +111,27 @@ function MemberPage() {
           ) : (
             <ul className="member-page__project-list">
               {member.projects.map((project) => (
-                <li key={project.id} className="member-page__project-card">
-                  {project.image ? (
-                    <img
-                      className="member-page__project-thumb"
-                      src={project.image}
-                      alt=""
-                      loading="lazy"
-                    />
-                  ) : (
-                    <div
-                      className="member-page__project-thumb member-page__project-thumb--empty"
-                      aria-hidden="true"
-                    />
-                  )}
-                  <h3>{project.title}</h3>
-                  <p>{project.summary}</p>
+                <li key={project.id}>
+                  <Link
+                    to={`/projects/${project.id}`}
+                    className="member-page__project-card"
+                  >
+                    {project.image ? (
+                      <img
+                        className="member-page__project-thumb"
+                        src={project.image}
+                        alt=""
+                        loading="lazy"
+                      />
+                    ) : (
+                      <div
+                        className="member-page__project-thumb member-page__project-thumb--empty"
+                        aria-hidden="true"
+                      />
+                    )}
+                    <h3>{project.title}</h3>
+                    <p>{project.summary}</p>
+                  </Link>
                 </li>
               ))}
             </ul>

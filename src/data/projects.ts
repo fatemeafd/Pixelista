@@ -22,7 +22,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "React", "Teamwork", "Portfolio", "Testing"],
     lessonsLearned:
       "توسعه گروهی، مدیریت شاخه‌های Git، طراحی کامپوننت‌های قابل استفاده مجدد، مدیریت وضعیت در URL و آزمون نرم‌افزار",
-    members: ["Fateme", "Elena", "Kimia", "Vania"],
+    members: ["fateme", "elena", "kimia", "vania"],
     image: "/svg/logo.svg",
     github: "https://github.com/fatemeafd/Pixelista",
   },
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "React", "E-commerce", "CI/CD", "Docker"],
     lessonsLearned:
       "نام‌گذاری معنادار، جداسازی مسئولیت‌ها، مدیریت وضعیت سبد خرید، کانتینرسازی build استاتیک و راه‌اندازی پایپ‌لاین CI/CD برای استقرار تکرارپذیر",
-    members: ["Fateme"],
+    members: ["fateme"],
     image: "/projects/fateme/clean-market-logo.svg",
     github: "https://github.com/fatemeafd/clean-code-shop",
     liveUrl: "https://clean-code-shop-elm1cvece-fafa-5955.vercel.app/",
@@ -66,7 +66,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "HTML", "CSS", "E-commerce", "RTL"],
     lessonsLearned:
       "ساختاردهی صفحه بزرگ با HTML معنایی، سازمان‌دهی CSS ماژولار با @import، Flexbox و positioning، چیدمان RTL برای محتوای فارسی و یکپارچه‌سازی کتابخانه اسلایدر",
-    members: ["Fateme"],
+    members: ["fateme"],
     image: "/projects/fateme/digikala-logo.svg",
     github: "https://github.com/fatemeafd/Digikala-website",
     liveUrl: "https://fatemeafd.github.io/Digikala-website/",
@@ -92,7 +92,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "HTML", "Tailwind", "Responsive", "CI/CD"],
     lessonsLearned:
       "چیدمان واکنش‌گرا با utility classهای Tailwind، طراحی موبایل‌اول و breakpointها، ساختار چندصفحه‌ای با Vite، ناوبری و فوتر قابل استفاده مجدد، کامپوننت‌های تعاملی و استقرار استاتیک با مرحله build",
-    members: ["Fateme"],
+    members: ["fateme"],
     image: "/projects/fateme/finwest-logo.svg",
     github: "https://github.com/fatemeafd/responsive-site",
     liveUrl: "https://fatemeafd.github.io/responsive-site/",
@@ -119,7 +119,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "JavaScript", "E-commerce", "RTL", "Tailwind"],
     lessonsLearned:
       "UI تعاملی با Vanilla JS و ES modules، رندر HTML پویا از JSON، یکپارچه‌سازی Swiper با RTL، سازمان‌دهی پروژه با Vite، ترکیب Tailwind با کلاس‌های سفارشی و مدیریت رویدادهای DOM",
-    members: ["Fateme"],
+    members: ["fateme"],
     image: "/projects/fateme/dastresi-logo.png",
     github: "https://github.com/fatemeafd/Dastresi-website-JS-project/",
     liveUrl: "https://fatemeafd.github.io/Dastresi-website-JS-project/",
@@ -146,7 +146,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "React", "E-commerce", "CI/CD", "Docker"],
     lessonsLearned:
       "مدیریت وضعیت، مسیریابی پیشرفته، ارتباط با API، توسعه مرحله‌ای، کانتینرسازی و استقرار خودکار",
-    members: ["Elena"],
+    members: ["elena"],
     image: "/projects/elena/orange-logo.svg",
     github: "https://github.com/elenamomeni-art/tracer-bullet-shop",
     liveUrl: "https://tracer-bullet-shop.vercel.app/",
@@ -160,7 +160,7 @@ export const projects: Project[] = [
     tools: [],
     tags: ["Frontend", "E-commerce"],
     lessonsLearned: "",
-    members: ["Kimia"],
+    members: ["kimia"],
   },
   {
     id: "vania-supermarket",
@@ -171,6 +171,6 @@ export const projects: Project[] = [
     tools: [],
     tags: ["Frontend", "E-commerce"],
     lessonsLearned: "",
-    members: ["Vania"],
+    members: ["vania"],
   },
 ];
