@@ -74,7 +74,7 @@ export const projects: Project[] = [
     description:
       "وب‌سایت چندصفحه‌ای بازاریابی آژانس دیجیتال الهام‌گرفته از Finsweet؛ پروژه پایانی Web Design 2",
     problem:
-    "نیاز به تمرین طراحی اولیه موبایل‌، چیدمان مدرن و استایل کامپوننت ‌محور با Tailwind CSS در یک سایت چندصفحه‌ای",
+      "نیاز به تمرین طراحی اولیه موبایل‌، چیدمان مدرن و استایل کامپوننت ‌محور با Tailwind CSS در یک سایت چندصفحه‌ای",
     solution:
       "ساخت صفحات Home، About، Features، Pricing، FAQ، Blog، Contact و Privacy با Tailwind CSS v4، کامپوننت‌های Flowbite، اسلایدر Swiper، بیلد با Vite و استقرار خودکار روی GitHub Pages",
     tools: [
@@ -116,8 +116,8 @@ export const projects: Project[] = [
     lessonsLearned:
       "UI تعاملی با Vanilla JS و ES modules، رندر HTML پویا از JSON، یکپارچه‌سازی Swiper با RTL، سازمان‌دهی پروژه با Vite، ترکیب Tailwind با کلاس‌های سفارشی و مدیریت رویدادهای DOM",
     members: ["Fateme"],
-    github: "https://github.com/fatemeafd/JS-project",
-    liveUrl: "https://fatemeafd.github.io/JS-project/",
+    github: "https://github.com/fatemeafd/Dastresi-website-JS-project/",
+    liveUrl: "https://fatemeafd.github.io/Dastresi-website-JS-project/",
   },
   {
     id: "tracer-bullet",
