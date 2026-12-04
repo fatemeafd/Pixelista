@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Toast from "../components/Toast";
 import { members } from "../data/members";
+import NotFound from "./NotFound";
 import "./MemberPage.css";
 
 function MemberPage() {
@@ -11,11 +12,14 @@ function MemberPage() {
 
   if (!member) {
     return (
-      <main className="member-page">
-        <h1>۴۰۴</h1>
-        <p>این صفحه پیدا نشد.</p>
-        <Link to="/team">بازگشت به اعضای تیم</Link>
-      </main>
+      <NotFound
+        title="عضو پیدا نشد"
+        text="این عضو وجود ندارد یا آدرسش اشتباه است."
+        backTo="/team"
+        backLabel="اعضای تیم"
+        secondaryTo="/"
+        secondaryLabel="بازگشت به خانه"
+      />
     );
   }
 
