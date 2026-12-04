@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import photoTeam from "../assets/images/Pixel-Art Portrait of Four Friends.png.jpeg";
 import ProjectCard from "../components/ProjectCard";
 import { members } from "../data/members";
 import { projects } from "../data/projects";
@@ -31,7 +30,7 @@ function Home() {
           </p>
         </div>
         <div className="hero-image">
-          <img src={photoTeam} alt="Pixelista Team" />
+          <img src="/members/pixelista.jpeg" alt="Pixelista Team" />
         </div>
       </section>
 
