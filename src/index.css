@@ -71,3 +71,13 @@ a {
 a:hover {
   color: var(--color-brown-dark);
 }
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1;
+}

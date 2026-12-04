@@ -51,7 +51,7 @@ function Projects() {
     <main className="projects-page">
       <h1>پروژه‌ها</h1>
       <p className="projects-page__intro">
-        با پروژه‌ها و نمونه‌کارهای اعضای تیم پیکسلیستا آشنا شوید.
+        با پروژه‌ها و نمونه‌کارهای اعضای تیم Pixelista آشنا شوید.
       </p>
       <ProjectFilters filters={filters} tags={tags} onChange={updateFilters} />
       <p className="projects-page__count" role="status">

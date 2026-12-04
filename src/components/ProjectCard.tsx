@@ -1,7 +1,6 @@
-
 import { Link, useLocation } from "react-router-dom";
-import type { Project } from "../types/project";
 import { members } from "../data/members";
+import type { Project } from "../types/project";
 import "./ProjectCard.css";
 
 type ProjectCardProps = {
@@ -10,7 +9,7 @@ type ProjectCardProps = {
 
 function ProjectCard({ project }: ProjectCardProps) {
   const builders = members.filter((member) =>
-    project.members.includes(member.slug)
+    project.members.includes(member.slug),
   );
   const location = useLocation();
 
@@ -26,9 +25,7 @@ function ProjectCard({ project }: ProjectCardProps) {
       )}
 
       <h2 dir="auto">{project.title}</h2>
-      <p className="project-card__description">
-        {project.description}
-      </p>
+      <p className="project-card__description">{project.description}</p>
 
       <ul className="project-card__tags" aria-label="برچسب‌ها">
         {project.tags.map((tag) => (

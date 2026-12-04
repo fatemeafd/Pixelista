@@ -4,6 +4,7 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
+import Home from "./pages/Home";
 import MemberPage from "./pages/MemberPage";
 import ProjectDetails from "./pages/ProjectDetails";
 import Projects from "./pages/Projects";
@@ -16,6 +17,7 @@ function App() {
         <Header />
         <div className="app__content">
           <Routes>
+            <Route path="/" element={<Home />} />
             <Route path="/team" element={<Team />} />
             <Route path="/team/:slug" element={<MemberPage />} />
             <Route path="/projects" element={<Projects />} />

@@ -1,6 +1,6 @@
 import { Link, useLocation, useParams } from "react-router-dom";
-import { projects } from "../data/projects";
 import { members } from "../data/members";
+import { projects } from "../data/projects";
 import "./ProjectDetails.css";
 
 function ProjectDetails() {
