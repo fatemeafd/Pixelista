@@ -49,7 +49,7 @@ export const members: Member[] = [
     ],
   },
   {
-    slug: "Elena",
+    slug: "elena",
     name: "النا",
     role: "",
     skills: ["React", "CSS"],
@@ -64,7 +64,7 @@ export const members: Member[] = [
     posts: [],
   },
   {
-    slug: "Kimia",
+    slug: "kimia",
     name: "کیمیا",
     role: "",
     skills: ["React", "CSS"],
@@ -79,7 +79,7 @@ export const members: Member[] = [
     posts: [],
   },
   {
-    slug: "Vania",
+    slug: "vania",
     name: "وانیا",
     role: "",
     skills: ["React", "CSS"],

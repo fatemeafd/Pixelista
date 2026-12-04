@@ -1,0 +1,72 @@
+.blog-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: border-color 0.2s ease;
+}
+
+.blog-card:hover {
+  border-color: var(--color-brown);
+}
+
+.blog-card h2 {
+  margin: 0 0 0.8rem;
+  color: var(--color-brown-dark);
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.blog-card h2 a {
+  color: inherit;
+}
+
+.blog-card h2 a:hover {
+  color: var(--color-brown);
+}
+
+.blog-card-excerpt {
+  color: var(--text-muted);
+  line-height: 1.9;
+  margin: 0 0 1.2rem;
+}
+
+.blog-card-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.blog-card-info > a {
+  color: var(--color-brown-dark);
+  font-weight: 700;
+}
+
+.blog-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.blog-card-tag {
+  background: var(--color-sage-light);
+  color: var(--color-forest);
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 520px) {
+  .blog-card {
+    padding: 1rem;
+  }
+
+  .blog-card-info {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+}
