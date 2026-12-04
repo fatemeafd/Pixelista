@@ -56,7 +56,7 @@ export const members: Member[] = [
       },
       {
         id: "pixelista",
-        title: "پیکسلیستا",
+        title: "Pixelista",
         summary: "سایت تیمی معرفی اعضا، پروژه‌ها و مقالات",
       },
     ],
