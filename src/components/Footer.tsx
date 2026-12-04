@@ -33,7 +33,7 @@ function Footer() {
 
       <div className="footer-bottom">
         <p>Pixelista © ۱۴۰۵</p>
-        <p>تیم کامل</p>
+        <Link to="/team">تیم کامل</Link>
       </div>
     </footer>
   );

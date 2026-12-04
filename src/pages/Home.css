@@ -76,65 +76,69 @@
   top: 0;
   left: 0;
   width: 100%;
-  height: 480px;
+  height: 100%;
   object-fit: cover;
   z-index: 3;
   transition: all 0.5s ease;
 }
 
 .team:hover img {
-  width: 160px;
-  height: 240px;
+  width: 140px;
+  height: 200px;
   border: 3px solid var(--border);
   border-radius: 18px;
   left: 50%;
-  top: 45px;
+  top: 40px;
   transform: translateX(-50%);
 }
 
 .team .info {
+  box-sizing: border-box;
   background-color: var(--surface);
   position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
+  inset: 0;
   z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
   color: var(--text);
-  padding: 16px;
-  padding-top: 80px;
+  padding: 1.5rem 1.25rem 2rem;
   text-align: center;
-  transform: scale(2);
-  transform-origin: bottom center;
-  transition: transform 0.5s ease;
-}
-
-.team:hover .info {
-  transform: scale(1);
 }
 
 .team .name {
-  font-size: 20px;
-  padding: 16px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.4;
   color: var(--accent);
+  padding-inline: 0.5rem;
 }
 
 .team .title {
   color: var(--text-muted);
-  font-size: 15px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  padding-inline: 0.75rem;
+  max-width: 100%;
 }
 
 .team .social {
-  padding-block: 16px;
-  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-block: 0.75rem 0;
+  font-size: 1.25rem;
 }
 
 .team .social i {
-  width: 48px;
-  padding: 8px;
+  width: 2.5rem;
+  padding: 0.5rem;
   background-color: var(--surface);
   color: var(--accent);
   border-radius: 14px;
-  margin: 4px;
   transition: all 0.3s ease;
 }
 
