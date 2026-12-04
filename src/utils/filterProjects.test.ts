@@ -22,7 +22,7 @@ const projects: Project[] = [
     description: "وب‌سایت معرفی اعضای تیم",
     tools: ["React", "TypeScript"],
     tags: ["Frontend", "React"],
-    members: ["fateme", "Elena"],
+    members: ["Fateme", "Elena"],
   },
   {
     ...baseProject,
@@ -40,7 +40,7 @@ const projects: Project[] = [
     description: "آزمایش نرم‌افزار",
     tools: ["Playwright", "TypeScript"],
     tags: ["Testing"],
-    members: ["fateme"],
+    members: ["Fateme"],
   },
 ];
 
@@ -51,8 +51,9 @@ const emptyFilters: ProjectFilterValues = {
 };
 
 function search(filters: Partial<ProjectFilterValues>) {
-  return filterProjects(projects, { ...emptyFilters, ...filters })
-    .map((project) => project.id);
+  return filterProjects(projects, { ...emptyFilters, ...filters }).map(
+    (project) => project.id,
+  );
 }
 
 describe("filterProjects", () => {
@@ -81,7 +82,7 @@ describe("filterProjects", () => {
   });
 
   it("searches by member slug", () => {
-    expect(search({ q: "fateme" })).toEqual(["portfolio", "testing"]);
+    expect(search({ q: "Fateme" })).toEqual(["portfolio", "testing"]);
   });
 
   it("searches by Persian member name", () => {
@@ -93,7 +94,7 @@ describe("filterProjects", () => {
   });
 
   it("filters by member", () => {
-    expect(search({ member: "fateme" })).toEqual(["portfolio", "testing"]);
+    expect(search({ member: "Fateme" })).toEqual(["portfolio", "testing"]);
   });
 
   it("filters by tag", () => {
@@ -101,11 +102,13 @@ describe("filterProjects", () => {
   });
 
   it("combines all three filters", () => {
-    expect(search({
-      q: "React",
-      member: "fateme",
-      tag: "Frontend",
-    })).toEqual(["portfolio"]);
+    expect(
+      search({
+        q: "React",
+        member: "Fateme",
+        tag: "Frontend",
+      }),
+    ).toEqual(["portfolio"]);
   });
 
   it("supports multiple search words", () => {

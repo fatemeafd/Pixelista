@@ -2,7 +2,7 @@ import type { Member } from "../types/member";
 
 export const members: Member[] = [
   {
-    slug: "fateme",
+    slug: "Fateme",
     name: "فاطمه احمدی‌ فرد",
     role: "مهندس تست نرم افزار",
     skills: [
@@ -35,9 +35,29 @@ export const members: Member[] = [
     email: "fateme.ahmadifard1994@gmail.com",
     projects: [
       {
-        id: "team-site",
-        title: "سایت تیم",
-        summary: "سایت تیم Pixelista",
+        id: "clean-code",
+        title: "تمیز مارکت",
+        summary: "فروشگاه اینترنتی مواد غذایی با تمرکز بر Clean Code",
+      },
+      {
+        id: "digikala-website",
+        title: "دیجی‌کالا",
+        summary: "بازطراحی فرانت‌اند صفحه اصلی دیجی‌کالا با HTML و CSS",
+      },
+      {
+        id: "responsive-site",
+        title: "سایت واکنش‌گرا",
+        summary: "وب‌سایت چندصفحه‌ای با Tailwind CSS؛ پروژه پایانی Web 2",
+      },
+      {
+        id: "Dastresi-website-JS-project",
+        title: "دسترسی",
+        summary: "فروشگاه RTL با Vanilla JS؛ پروژه پایانی Web 3",
+      },
+      {
+        id: "pixelista",
+        title: "پیکسلیستا",
+        summary: "سایت تیمی معرفی اعضا، پروژه‌ها و مقالات",
       },
     ],
     posts: [
