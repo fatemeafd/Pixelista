@@ -2,17 +2,17 @@
 
 Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 
-**Demo:** _Add live URL after deploy_
+**Demo:** "https://pixelista-team.vercel.app/"
 **Repo:** https://github.com/fatemeafd/Pixelista
 
 ## Team
 
-| Member            | Contribution                                                            |
-| ----------------- | ----------------------------------------------------------------------- |
+| Member            | Contribution                                                                                            |
+| ----------------- | ------------------------------------------------------------------------------------------------------- |
 | Fateme Ahmadifard | Core app structure and routing, team/member flows, Docker + CI, and final project integration/refactors |
-| Elena Momeni      | Projects/search implementation, profile + resume updates, blog/test-related fixes |
-| Kimia Rakei       | Home page implementation and UI updates across shared components |
-| Vania Ghorbani    | Blog pages and post flow implementation |
+| Elena Momeni      | Projects/search implementation, profile + resume updates, blog/test-related fixes                       |
+| Kimia Rakei       | Home page implementation and UI updates across shared components                                        |
+| Vania Ghorbani    | Blog pages and post flow implementation                                                                 |
 
 ### Changed files by member (from merged PRs)
 
@@ -77,23 +77,23 @@ On push/PR (`.github/workflows/ci.yml`):
 
 ## Pull Requests
 
-| PR | Author | Title |
-| -- | ------ | ----- |
-| [#1](https://github.com/fatemeafd/Pixelista/pull/1) | Fateme | feat: header footer |
-| [#2](https://github.com/fatemeafd/Pixelista/pull/2) | Fateme | feat: teams page |
-| [#3](https://github.com/fatemeafd/Pixelista/pull/3) | Fateme | feat: make responsive & hamburger menu & member page |
-| [#4](https://github.com/fatemeafd/Pixelista/pull/4) | Vania | feat: add blog pages |
-| [#5](https://github.com/fatemeafd/Pixelista/pull/5) | Elena | feat(projects): implement search, filters, project details and command palette |
-| [#6](https://github.com/fatemeafd/Pixelista/pull/6) | Kimia | feat: add Kimia portfolio projects |
-| [#7](https://github.com/fatemeafd/Pixelista/pull/7) | Fateme | feat: add projects & posts section & not found page |
-| [#8](https://github.com/fatemeafd/Pixelista/pull/8) | Kimia | feat: add Pixelistas home page |
-| [#9](https://github.com/fatemeafd/Pixelista/pull/9) | Fateme | fix: fix App |
-| [#10](https://github.com/fatemeafd/Pixelista/pull/10) | Fateme | chore: change fateme to Fateme |
-| [#11](https://github.com/fatemeafd/Pixelista/pull/11) | Fateme | chore: update project demo |
-| [#12](https://github.com/fatemeafd/Pixelista/pull/12) | Elena | fix(projects): align member slugs with team data |
-| [#13](https://github.com/fatemeafd/Pixelista/pull/13) | Fateme | feat: add my projects details |
-| [#14](https://github.com/fatemeafd/Pixelista/pull/14) | Fateme | chore: update project card |
-| [#15](https://github.com/fatemeafd/Pixelista/pull/15) | Elena | feat(profile): add Elena's resume and update blog content |
-| [#16](https://github.com/fatemeafd/Pixelista/pull/16) | Fateme | feat: docker |
-| [#17](https://github.com/fatemeafd/Pixelista/pull/17) | Vania | feat: add Vania profile and Least Surprise project |
-| [#18](https://github.com/fatemeafd/Pixelista/pull/18) | Fateme | fix: fix link to member project |
+| PR                                                    | Author | Title                                                                          |
+| ----------------------------------------------------- | ------ | ------------------------------------------------------------------------------ |
+| [#1](https://github.com/fatemeafd/Pixelista/pull/1)   | Fateme | feat: header footer                                                            |
+| [#2](https://github.com/fatemeafd/Pixelista/pull/2)   | Fateme | feat: teams page                                                               |
+| [#3](https://github.com/fatemeafd/Pixelista/pull/3)   | Fateme | feat: make responsive & hamburger menu & member page                           |
+| [#4](https://github.com/fatemeafd/Pixelista/pull/4)   | Vania  | feat: add blog pages                                                           |
+| [#5](https://github.com/fatemeafd/Pixelista/pull/5)   | Elena  | feat(projects): implement search, filters, project details and command palette |
+| [#6](https://github.com/fatemeafd/Pixelista/pull/6)   | Kimia  | feat: add Kimia portfolio projects                                             |
+| [#7](https://github.com/fatemeafd/Pixelista/pull/7)   | Fateme | feat: add projects & posts section & not found page                            |
+| [#8](https://github.com/fatemeafd/Pixelista/pull/8)   | Kimia  | feat: add Pixelistas home page                                                 |
+| [#9](https://github.com/fatemeafd/Pixelista/pull/9)   | Fateme | fix: fix App                                                                   |
+| [#10](https://github.com/fatemeafd/Pixelista/pull/10) | Fateme | chore: change fateme to Fateme                                                 |
+| [#11](https://github.com/fatemeafd/Pixelista/pull/11) | Fateme | chore: update project demo                                                     |
+| [#12](https://github.com/fatemeafd/Pixelista/pull/12) | Elena  | fix(projects): align member slugs with team data                               |
+| [#13](https://github.com/fatemeafd/Pixelista/pull/13) | Fateme | feat: add my projects details                                                  |
+| [#14](https://github.com/fatemeafd/Pixelista/pull/14) | Fateme | chore: update project card                                                     |
+| [#15](https://github.com/fatemeafd/Pixelista/pull/15) | Elena  | feat(profile): add Elena's resume and update blog content                      |
+| [#16](https://github.com/fatemeafd/Pixelista/pull/16) | Fateme | feat: docker                                                                   |
+| [#17](https://github.com/fatemeafd/Pixelista/pull/17) | Vania  | feat: add Vania profile and Least Surprise project                             |
+| [#18](https://github.com/fatemeafd/Pixelista/pull/18) | Fateme | fix: fix link to member project                                                |
