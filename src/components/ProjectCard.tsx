@@ -1,4 +1,4 @@
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { members } from "../data/members";
 import type { Project } from "../types/project";
 import "./ProjectCard.css";
@@ -13,12 +13,14 @@ function ProjectCard({ project }: ProjectCardProps) {
   const builders = members.filter((member) =>
     project.members.includes(member.slug),
   );
+  const navigate = useNavigate();
   const location = useLocation();
+  const detailsPath = `/projects/${project.id}${location.search}`;
   const visibleTags = project.tags.slice(0, MAX_VISIBLE_TAGS);
   const hiddenTags = project.tags.slice(MAX_VISIBLE_TAGS);
 
   return (
-    <article className="project-card">
+    <article className="project-card" onClick={() => navigate(detailsPath)}>
       {project.image && (
         <img
           className="project-card__image"
@@ -56,6 +58,7 @@ function ProjectCard({ project }: ProjectCardProps) {
               <Link
                 className="project-card__member-link"
                 to={`/team/${member.slug}`}
+                onClick={(event) => event.stopPropagation()}
               >
                 {member.name}
               </Link>
@@ -66,8 +69,9 @@ function ProjectCard({ project }: ProjectCardProps) {
 
       <Link
         className="project-card__link"
-        to={`/projects/${project.id}${location.search}`}
+        to={detailsPath}
         aria-label={`مشاهده جزئیات ${project.title}`}
+        onClick={(event) => event.stopPropagation()}
       >
         مشاهده جزئیات
       </Link>
