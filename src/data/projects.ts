@@ -22,7 +22,7 @@ export const projects: Project[] = [
     tags: ["Frontend", "React", "Teamwork", "Portfolio", "Testing"],
     lessonsLearned:
       "توسعه گروهی، مدیریت شاخه‌های Git، طراحی کامپوننت‌های قابل استفاده مجدد، مدیریت وضعیت در URL و آزمون نرم‌افزار",
-    members: ["fateme", "Elena", "Kimia", "Vania"],
+    members: ["Fateme", "Elena", "Kimia", "Vania"],
     github: "https://github.com/fatemeafd/Pixelista",
   },
   {

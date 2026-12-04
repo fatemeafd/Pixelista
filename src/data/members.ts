@@ -2,7 +2,7 @@ import type { Member } from "../types/member";
 
 export const members: Member[] = [
   {
-    slug: "fateme",
+    slug: "Fateme",
     name: "فاطمه احمدی‌ فرد",
     role: "مهندس تست نرم افزار",
     skills: [
