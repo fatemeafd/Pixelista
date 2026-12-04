@@ -2,21 +2,9 @@ import { Link } from "react-router-dom";
 import ProjectCard from "../components/ProjectCard";
 import { members } from "../data/members";
 import { projects } from "../data/projects";
-import type { Project } from "../types/project";
 import "./Home.css";
 
-const featuredProjectIds = [
-  "pixelista",
-  "tracer-bullet",
-  "clean-code",
-  "digikala-website",
-  "responsive-site",
-  "Dastresi-website-JS-project",
-] as const;
-
-const featuredProjects = featuredProjectIds
-  .map((id) => projects.find((project) => project.id === id))
-  .filter((project): project is Project => Boolean(project?.image));
+const featuredProjects = projects.filter((project) => Boolean(project.image));
 
 function Home() {
   return (
