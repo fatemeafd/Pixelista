@@ -26,15 +26,98 @@ export const projects: Project[] = [
     github: "https://github.com/fatemeafd/Pixelista",
   },
   {
-    id: "fateme-supermarket",
-    title: "فروشگاه اینترنتی فاطمه",
-    description: "اطلاعات پروژه به‌زودی تکمیل خواهد شد.",
-    problem: "",
-    solution: "",
-    tools: [],
-    tags: ["Frontend", "E-commerce"],
-    lessonsLearned: "",
-    members: ["fateme"],
+    id: "clean-code",
+    title: "فروشگاه اینترنتی تمیز مارکت (Clean Code)",
+    description:
+      "فروشگاه آنلاین مواد غذایی با تمرکز بر کد تمیز، معماری خوانا و تجربه خرید روان",
+    problem:
+      "نیاز به ساخت یک فروشگاه اینترنتی سوپرمارکت که هم رابط کاربری ساده داشته باشد و هم با اصول Clean Code قابل نگهداری و توسعه بماند",
+    solution:
+      "پیاده‌سازی فروشگاه با React و TypeScript، مسیریابی با TanStack Router، مدیریت سبد خرید با Context و useReducer، مدیریت تم و جستجو با Zustand، کانتینرسازی چندمرحله‌ای با Docker و nginx، و استقرار خودکار روی Vercel از طریق GitHub Actions",
+    tools: [
+      "React",
+      "TypeScript",
+      "TanStack Router",
+      "Zustand",
+      "Vite",
+      "Docker",
+      "Vercel",
+      "GitHub Actions",
+    ],
+    tags: ["Frontend", "React", "E-commerce", "CI/CD", "Docker"],
+    lessonsLearned:
+      "نام‌گذاری معنادار، جداسازی مسئولیت‌ها، مدیریت وضعیت سبد خرید، کانتینرسازی build استاتیک و راه‌اندازی پایپ‌لاین CI/CD برای استقرار تکرارپذیر",
+    members: ["Fateme"],
+    github: "https://github.com/fatemeafd/clean-code-shop",
+    liveUrl: "https://clean-code-shop-elm1cvece-fafa-5955.vercel.app/",
+  },
+  {
+    id: "digikala-website",
+    title: "بازطراحی وب‌سایت دیجی‌کالا",
+    description:
+      "بازسازی فرانت‌اند صفحه اصلی دیجی‌کالا به‌عنوان پروژه پایانی Web 1 با HTML و CSS",
+    problem:
+      "نیاز به تمرین HTML معنایی، چیدمان CSS، طراحی واکنش‌گرا و ساخت لندینگ چندبخشی بر اساس یک وب‌سایت واقعی",
+    solution:
+      "پیاده‌سازی صفحه اصلی RTL با سکشن‌هایی مثل هدر، استوری، اسلایدر، شگفت‌انگیز، دسته‌بندی‌ها، کاروسل محصولات، مجله و فوتر، به‌همراه صفحه ورود جداگانه و کاروسل‌های Swiper",
+    tools: ["HTML", "CSS", "JavaScript", "Swiper", "GitHub Pages"],
+    tags: ["Frontend", "HTML", "CSS", "E-commerce", "RTL"],
+    lessonsLearned:
+      "ساختاردهی صفحه بزرگ با HTML معنایی، سازمان‌دهی CSS ماژولار با @import، Flexbox و positioning، چیدمان RTL برای محتوای فارسی و یکپارچه‌سازی کتابخانه اسلایدر",
+    members: ["Fateme"],
+    github: "https://github.com/fatemeafd/Digikala-website",
+    liveUrl: "https://fatemeafd.github.io/Digikala-website/",
+  },
+  {
+    id: "responsive-site",
+    title: "سایت واکنش‌گرا (Responsive Site)",
+    description:
+      "وب‌سایت چندصفحه‌ای بازاریابی آژانس دیجیتال الهام‌گرفته از Finsweet؛ پروژه پایانی Web Design 2",
+    problem:
+    "نیاز به تمرین طراحی اولیه موبایل‌، چیدمان مدرن و استایل کامپوننت ‌محور با Tailwind CSS در یک سایت چندصفحه‌ای",
+    solution:
+      "ساخت صفحات Home، About، Features، Pricing، FAQ، Blog، Contact و Privacy با Tailwind CSS v4، کامپوننت‌های Flowbite، اسلایدر Swiper، بیلد با Vite و استقرار خودکار روی GitHub Pages",
+    tools: [
+      "HTML",
+      "Tailwind CSS",
+      "Vite",
+      "Flowbite",
+      "Swiper",
+      "GitHub Actions",
+      "GitHub Pages",
+    ],
+    tags: ["Frontend", "HTML", "Tailwind", "Responsive", "CI/CD"],
+    lessonsLearned:
+      "چیدمان واکنش‌گرا با utility classهای Tailwind، طراحی موبایل‌اول و breakpointها، ساختار چندصفحه‌ای با Vite، ناوبری و فوتر قابل استفاده مجدد، کامپوننت‌های تعاملی و استقرار استاتیک با مرحله build",
+    members: ["Fateme"],
+    github: "https://github.com/fatemeafd/responsive-site",
+    liveUrl: "https://fatemeafd.github.io/responsive-site/",
+  },
+  {
+    id: "Dastresi-website-JS-project",
+    title: "فروشگاه اینترنتی دسترسی (JS Project)",
+    description:
+      "صفحه اصلی فروشگاه RTL فارسی الهام‌گرفته از Dastrasi؛ پروژه پایانی Web Design 3 با تمرکز بر JavaScript",
+    problem:
+      "نیاز به تمرین رابط کاربری پویا، ناوبری داده‌محور و اسلایدرهای تعاملی با Vanilla JavaScript",
+    solution:
+      "پیاده‌سازی هوم‌پیج فروشگاهی با منوی چندسطحی از JSON، اسلایدرهای Swiper، تایمر پیشنهاد روزانه، Tailwind CSS v4، بیلد با Vite و استقرار خودکار روی GitHub Pages",
+    tools: [
+      "HTML",
+      "JavaScript",
+      "Tailwind CSS",
+      "Vite",
+      "Swiper",
+      "JSON",
+      "GitHub Actions",
+      "GitHub Pages",
+    ],
+    tags: ["Frontend", "JavaScript", "E-commerce", "RTL", "Tailwind"],
+    lessonsLearned:
+      "UI تعاملی با Vanilla JS و ES modules، رندر HTML پویا از JSON، یکپارچه‌سازی Swiper با RTL، سازمان‌دهی پروژه با Vite، ترکیب Tailwind با کلاس‌های سفارشی و مدیریت رویدادهای DOM",
+    members: ["Fateme"],
+    github: "https://github.com/fatemeafd/JS-project",
+    liveUrl: "https://fatemeafd.github.io/JS-project/",
   },
   {
     id: "tracer-bullet",
