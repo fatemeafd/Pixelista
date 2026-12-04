@@ -67,13 +67,13 @@ export const members: Member[] = [
     ],
     posts: [
       {
-        slug: "why-testing-matters",
-        title: "چرا تست اتوماسیون مهم است",
-        date: "۸ آذر",
+        slug: "why-react-router",
+        title: "چرا React Router را برای Pixelista انتخاب کردیم؟",
+        date: "۸ آذر ۱۴۰۵",
       },
       {
         slug: "project-card-click",
-        title: "برای کلیک روی کل کارت، تغییر CSS بهتر است یا React؟",
+        title: "برای کلیک روی کل کارت، CSS بهتر است یا React؟",
         date: "۱۴ آذر ۱۴۰۵",
       },
       {
@@ -133,7 +133,13 @@ export const members: Member[] = [
     education: [],
     email: "",
     projects: [],
-    posts: [],
+    posts: [
+      {
+        slug: "team-work-distribution",
+        title: "چطور کار را بین خودمان تقسیم کردیم؟",
+        date: "۱۰ آذر ۱۴۰۵",
+      },
+    ],
   },
   {
     slug: "vania",
@@ -188,6 +194,12 @@ export const members: Member[] = [
         image: "/svg/logo.svg",
       },
     ],
-    posts: [],
+    posts: [
+      {
+        slug: "what-we-learned",
+        title: "در مسیر ساخت Pixelista چه چیزهایی یاد گرفتیم؟",
+        date: "۱۱ آذر ۱۴۰۵",
+      },
+    ],
   },
 ];
