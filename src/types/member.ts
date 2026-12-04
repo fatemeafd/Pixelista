@@ -18,6 +18,7 @@ export type MemberProject = {
   id: string;
   title: string;
   summary: string;
+  image?: string;
 };
 
 export type MemberPost = {

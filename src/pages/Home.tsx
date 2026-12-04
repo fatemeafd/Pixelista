@@ -1,35 +1,24 @@
 import { Link } from "react-router-dom";
-import photoTeam from "../assets/images/Pixel-Art Portrait of Four Friends.png.jpeg";
-import project1 from "../assets/images/portfolio1.jpg";
-import project2 from "../assets/images/portfolio2.jpg";
-import project3 from "../assets/images/portfolio3.jpg";
-import project4 from "../assets/images/portfolio4.jpg";
+import ProjectCard from "../components/ProjectCard";
 import { members } from "../data/members";
+import { projects } from "../data/projects";
+import type { Project } from "../types/project";
 import "./Home.css";
 
+const featuredProjectIds = [
+  "pixelista",
+  "tracer-bullet",
+  "clean-code",
+  "digikala-website",
+  "responsive-site",
+  "Dastresi-website-JS-project",
+] as const;
+
+const featuredProjects = featuredProjectIds
+  .map((id) => projects.find((project) => project.id === id))
+  .filter((project): project is Project => Boolean(project?.image));
+
 function Home() {
-  const projects = [
-    {
-      title: "Project One",
-      description: "HTML / CSS / JavaScript",
-      image: project1,
-    },
-    {
-      title: "Project Two",
-      description: "HTML / CSS",
-      image: project2,
-    },
-    {
-      title: "Project Three",
-      description: "HTML / CSS",
-      image: project3,
-    },
-    {
-      title: "Project Four",
-      description: "HTML / CSS",
-      image: project4,
-    },
-  ];
   return (
     <main className="home-page">
       <section className="hero">
@@ -41,7 +30,7 @@ function Home() {
           </p>
         </div>
         <div className="hero-image">
-          <img src={photoTeam} alt="Pixelista Team" />
+          <img src="/members/pixelista.jpeg" alt="Pixelista Team" />
         </div>
       </section>
 
@@ -69,17 +58,17 @@ function Home() {
       </section>
 
       <section className="projects">
-        <h2>Selected Projects</h2>
+        <h2 className="home-section__title">پروژه‌های منتخب</h2>
 
         <div className="projects-container">
-          {projects.map((project) => (
-            <div className="project-card" key={project.title}>
-              <img src={project.image} alt={project.title} />
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-            </div>
+          {featuredProjects.map((project) => (
+            <ProjectCard project={project} key={project.id} />
           ))}
         </div>
+
+        <Link className="projects__all-link" to="/projects">
+          همه پروژه‌ها
+        </Link>
       </section>
     </main>
   );

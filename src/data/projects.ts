@@ -23,6 +23,7 @@ export const projects: Project[] = [
     lessonsLearned:
       "توسعه گروهی، مدیریت شاخه‌های Git، طراحی کامپوننت‌های قابل استفاده مجدد، مدیریت وضعیت در URL و آزمون نرم‌افزار",
     members: ["Fateme", "Elena", "Kimia", "Vania"],
+    image: "/svg/logo.svg",
     github: "https://github.com/fatemeafd/Pixelista",
   },
   {
@@ -48,6 +49,7 @@ export const projects: Project[] = [
     lessonsLearned:
       "نام‌گذاری معنادار، جداسازی مسئولیت‌ها، مدیریت وضعیت سبد خرید، کانتینرسازی build استاتیک و راه‌اندازی پایپ‌لاین CI/CD برای استقرار تکرارپذیر",
     members: ["Fateme"],
+    image: "/projects/fateme/clean-market-logo.svg",
     github: "https://github.com/fatemeafd/clean-code-shop",
     liveUrl: "https://clean-code-shop-elm1cvece-fafa-5955.vercel.app/",
   },
@@ -65,6 +67,7 @@ export const projects: Project[] = [
     lessonsLearned:
       "ساختاردهی صفحه بزرگ با HTML معنایی، سازمان‌دهی CSS ماژولار با @import، Flexbox و positioning، چیدمان RTL برای محتوای فارسی و یکپارچه‌سازی کتابخانه اسلایدر",
     members: ["Fateme"],
+    image: "/projects/fateme/digikala-logo.svg",
     github: "https://github.com/fatemeafd/Digikala-website",
     liveUrl: "https://fatemeafd.github.io/Digikala-website/",
   },
@@ -90,6 +93,7 @@ export const projects: Project[] = [
     lessonsLearned:
       "چیدمان واکنش‌گرا با utility classهای Tailwind، طراحی موبایل‌اول و breakpointها، ساختار چندصفحه‌ای با Vite، ناوبری و فوتر قابل استفاده مجدد، کامپوننت‌های تعاملی و استقرار استاتیک با مرحله build",
     members: ["Fateme"],
+    image: "/projects/fateme/finwest-logo.svg",
     github: "https://github.com/fatemeafd/responsive-site",
     liveUrl: "https://fatemeafd.github.io/responsive-site/",
   },
@@ -116,6 +120,7 @@ export const projects: Project[] = [
     lessonsLearned:
       "UI تعاملی با Vanilla JS و ES modules، رندر HTML پویا از JSON، یکپارچه‌سازی Swiper با RTL، سازمان‌دهی پروژه با Vite، ترکیب Tailwind با کلاس‌های سفارشی و مدیریت رویدادهای DOM",
     members: ["Fateme"],
+    image: "/projects/fateme/dastresi-logo.png",
     github: "https://github.com/fatemeafd/Dastresi-website-JS-project/",
     liveUrl: "https://fatemeafd.github.io/Dastresi-website-JS-project/",
   },
@@ -142,6 +147,7 @@ export const projects: Project[] = [
     lessonsLearned:
       "مدیریت وضعیت، مسیریابی پیشرفته، ارتباط با API، توسعه مرحله‌ای، کانتینرسازی و استقرار خودکار",
     members: ["Elena"],
+    image: "/projects/elena/orange-logo.svg",
     github: "https://github.com/elenamomeni-art/tracer-bullet-shop",
     liveUrl: "https://tracer-bullet-shop.vercel.app/",
   },
