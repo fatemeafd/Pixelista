@@ -22,7 +22,7 @@ const projects: Project[] = [
     description: "وب‌سایت معرفی اعضای تیم",
     tools: ["React", "TypeScript"],
     tags: ["Frontend", "React"],
-    members: ["Fateme", "Elena"],
+    members: ["fateme", "elena"],
   },
   {
     ...baseProject,
@@ -31,7 +31,7 @@ const projects: Project[] = [
     description: "داشبورد مدیریت",
     tools: ["TypeScript", "CSS"],
     tags: ["Frontend", "Dashboard"],
-    members: ["Kimia", "Vania"],
+    members: ["kimia", "vania"],
   },
   {
     ...baseProject,
@@ -40,7 +40,7 @@ const projects: Project[] = [
     description: "آزمایش نرم‌افزار",
     tools: ["Playwright", "TypeScript"],
     tags: ["Testing"],
-    members: ["Fateme"],
+    members: ["fateme"],
   },
 ];
 
@@ -82,7 +82,7 @@ describe("filterProjects", () => {
   });
 
   it("searches by member slug", () => {
-    expect(search({ q: "Fateme" })).toEqual(["portfolio", "testing"]);
+    expect(search({ q: "fateme" })).toEqual(["portfolio", "testing"]);
   });
 
   it("searches by Persian member name", () => {
@@ -94,7 +94,7 @@ describe("filterProjects", () => {
   });
 
   it("filters by member", () => {
-    expect(search({ member: "Fateme" })).toEqual(["portfolio", "testing"]);
+    expect(search({ member: "fateme" })).toEqual(["portfolio", "testing"]);
   });
 
   it("filters by tag", () => {
@@ -105,7 +105,7 @@ describe("filterProjects", () => {
     expect(
       search({
         q: "React",
-        member: "Fateme",
+        member: "fateme",
         tag: "Frontend",
       }),
     ).toEqual(["portfolio"]);
@@ -128,7 +128,7 @@ describe("filterProjects", () => {
   });
 
   it("returns no results for incompatible filters", () => {
-    expect(search({ member: "Kimia", tag: "Testing" })).toEqual([]);
+    expect(search({ member: "kimia", tag: "Testing" })).toEqual([]);
   });
 
   it("ignores whitespace-only searches", () => {

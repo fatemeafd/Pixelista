@@ -30,3 +30,4 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-04 | Cursor | Re-review `feat/blog` after fix commit; note leftovers (nav routes, BlogPost tag CSS) | Diffed fix commit vs prior review checklist |
 | 2026-12-04 | Cursor | Re-review `feat/pixelistas-home` after author fixes; apply leftovers: `.home-page` scope, sticky header, palette cleanup | Checked Home vs Team pages + CSS vars |
 | 2026-12-04 | Cursor | Resolve merge conflicts: `Header.css` (align with `Header.tsx`), `Footer.css`, dedupe `App.tsx` routes/layout | `git status` no longer `UU`; compared to `Header.tsx` / `Footer.tsx` |
+| 2026-12-05 | Cursor | Member page: link projects to `/projects/:id`; lowercase member slugs (`fateme`, …) | lint + test + build |
