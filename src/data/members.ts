@@ -71,6 +71,11 @@ export const members: Member[] = [
         title: "چرا تست اتوماسیون مهم است",
         date: "۸ آذر",
       },
+      {
+        slug: "project-card-click",
+        title: "برای کلیک روی کل کارت، تغییر CSS بهتر است یا React؟",
+        date: "۱۴ آذر ۱۴۰۵",
+      },
     ],
   },
   {
