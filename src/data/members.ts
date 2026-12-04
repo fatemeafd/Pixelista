@@ -76,6 +76,11 @@ export const members: Member[] = [
         title: "برای کلیک روی کل کارت، تغییر CSS بهتر است یا React؟",
         date: "۱۴ آذر ۱۴۰۵",
       },
+      {
+        slug: "nginx-not-node",
+        title: "چرا ایمیج نهایی را با nginx ساختیم، نه با Node؟",
+        date: "۱۵ آذر ۱۴۰۵",
+      },
     ],
   },
   {

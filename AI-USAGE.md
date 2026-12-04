@@ -35,3 +35,5 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Add `docker` job to CI workflow | Checked `.github/workflows/ci.yml` |
 | 2026-12-05 | Cursor | Update README PR section: titles/authors + per-member changed files based on merged PR history | Cross-checked PR list and changed paths against git history |
 | 2026-12-05 | Cursor | Open project details from a card click with onClick | Card title opens `/projects/:id`; member link opens `/team/:slug` |
+| 2026-12-05 | Cursor | Add Fateme's blog post on the nginx Docker image (`nginx-not-node`) and link it from her profile | Opened `/blog/nginx-not-node` and `/team/fateme` |
+| 2026-12-05 | Cursor | Home hero: larger team photo, 4:3 rectangle on desktop, photo below the text on small screens, same side edges as the team cards | Browser: desktop photo beside text; narrow screen text then photo; hero and team cards share both side edges |
