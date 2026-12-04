@@ -38,26 +38,31 @@ export const members: Member[] = [
         id: "clean-code",
         title: "تمیز مارکت",
         summary: "فروشگاه اینترنتی مواد غذایی با تمرکز بر Clean Code",
+        image: "/projects/fateme/clean-market-logo.svg",
       },
       {
         id: "digikala-website",
         title: "دیجی‌کالا",
         summary: "بازطراحی فرانت‌اند صفحه اصلی دیجی‌کالا با HTML و CSS",
+        image: "/projects/fateme/digikala-logo.svg",
       },
       {
         id: "responsive-site",
         title: "سایت واکنش‌گرا",
         summary: "وب‌سایت چندصفحه‌ای با Tailwind CSS؛ پروژه پایانی Web 2",
+        image: "/projects/fateme/finwest-logo.svg",
       },
       {
         id: "Dastresi-website-JS-project",
         title: "دسترسی",
         summary: "فروشگاه RTL با Vanilla JS؛ پروژه پایانی Web 3",
+        image: "/projects/fateme/dastresi-logo.png",
       },
       {
         id: "pixelista",
         title: "Pixelista",
         summary: "سایت تیمی معرفی اعضا، پروژه‌ها و مقالات",
+        image: "/svg/logo.svg",
       },
     ],
     posts: [
