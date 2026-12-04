@@ -28,6 +28,7 @@ Before claiming work is done, run `npm run lint`, `npm run test` and `npm run bu
 - Styles: one CSS file per component/page; use `:root` variables from `src/index.css`.
 - Class names: simple / light BEM (e.g. `member-card`, `member-page__avatar`).
 - Routing with `react-router-dom`: `/` (Home), `/team`, `/team/:slug`, `/projects`, `/projects/:id`, `/blog`, `/blog/:slug`, and `*` (NotFound).
+- Home projects list must be data-driven from `src/data/projects.ts` (do not hardcode selected project IDs in `src/pages/Home.tsx`).
 - UI copy stays Persian; keep the page RTL.
 - Strict TypeScript: no `any`, no `@ts-ignore`, no non-null assertions (`!`) unless strongly justified.
 - Do only what was asked; no broad refactors or new dependencies without approval.
