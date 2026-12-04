@@ -1,23 +1,15 @@
+import { Link } from "react-router-dom"
+import { members } from "../data/members"
 import photoTeam from "../assets/images/Pixel-Art Portrait of Four Friends.png.jpeg"
-import Elena from "../assets/images/Elena1.jpg"
-import Fatemeh from "../assets/images/fatemeh1.jpg"
-import Kimia from "../assets/images/kimia.jpg"
-import Vania from "../assets/images/vania3.jpeg"
 import project1 from "../assets/images/portfolio1.jpg";
 import project2 from "../assets/images/portfolio2.jpg";
 import project3 from "../assets/images/portfolio3.jpg";
 import project4 from "../assets/images/portfolio4.jpg";
 import "./Home.css";
+import Member from "./Member";
 
 function Home() {
 
-  const members = [
-    { name: "Fatemeh Ahmadi-Fard", job: "SEO", image: Fatemeh },
-    { name: "Elena Momeni", job: "SEO", image: Elena },
-    { name: "Kimia Rakei", job: "SEO", image: Kimia },
-    { name: "Vania Ghorbani", job: "SEO", image: Vania },
-  ];
-  
   const projects = [
   {
     title: "Project One",
@@ -56,32 +48,24 @@ function Home() {
          
          <h2>اعضای تیم</h2>
       <section className="team-container">
-        
-        {members.map((member) => (
-           <div className="team" key={member.name}>
-  <img src={member.image} alt={member.name} />
+         {members.map((member) => (
+  <Link
+    to={`/team/${member.slug}`}
+    className="team"
+    key={member.slug}
+  >
+    <img src={member.image} alt={member.name} />
 
-  <div className="info">
-    <div className="name">{member.name}</div>
-    <div className="title">{member.job}</div>
-
-    <div className="social">
-      <a href="#">
-        <i className="fa-brands fa-github"></i>
-      </a>
-
-      <a href="#">
-        <i className="fa-brands fa-telegram"></i>
-      </a>
+    <div className="info">
+      <div className="name">{member.name}</div>
+      <div className="title">{member.role}</div>
     </div>
-  </div>
-</div>
-        ))}
-
+  </Link>
+))}
       </section>
       <section className="projects">
         <h2>Selected Projects</h2>
-
+           
         <div className="projects-container">
           {projects.map((project) => (
             <div className="project-card" key={project.title}>
