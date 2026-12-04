@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useRef, useState } from "react";
 import type { KeyboardEvent, MouseEvent } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { searchCommands } from "../utils/commandItems";
 import "./CommandPalette.css";
@@ -123,7 +123,11 @@ function CommandPalette() {
             >
               بستن
             </button>
-            <kbd dir="ltr" className="command-palette__close-hint" aria-hidden="true">
+            <kbd
+              dir="ltr"
+              className="command-palette__close-hint"
+              aria-hidden="true"
+            >
               Esc
             </kbd>
           </div>
