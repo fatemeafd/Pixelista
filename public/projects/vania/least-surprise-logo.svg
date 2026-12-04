@@ -1,0 +1,23 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="48"
+     height="48"
+     viewBox="0 0 48 48"
+     role="img"
+     aria-label="Least Surprise Store Logo">
+  <circle cx="24" cy="24" r="22" fill="#059669"/>
+  <path d="M14 16 h6 l4 14 h12 l3 -10 h-22"
+        stroke="#ffffff"
+        stroke-width="2.5"
+        fill="none"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+  <circle cx="25" cy="34" r="2.2" fill="#ffffff"/>
+  <circle cx="34" cy="34" r="2.2" fill="#ffffff"/>
+  <path d="M21 23 l3 3 l6 -6"
+        stroke="#fcd34d"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        fill="none"/>
+</svg>
