@@ -16,6 +16,14 @@ header {
   min-width: 0;
 }
 
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
 .brand {
   display: flex;
   align-items: center;
@@ -32,6 +40,7 @@ header {
 .brand img {
   display: block;
   image-rendering: pixelated;
+  flex-shrink: 0;
 }
 
 .menu-btn {
@@ -115,4 +124,29 @@ header {
   font-weight: 700;
   border-bottom: 2px solid var(--color-brown);
   padding-bottom: 0.15rem;
+}
+
+@media (max-width: 480px) {
+  .header__top {
+    gap: 0.5rem;
+  }
+
+  .header__actions {
+    gap: 0.4rem;
+  }
+
+  .brand {
+    gap: 0.35rem;
+    font-size: 1rem;
+  }
+
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .menu-btn {
+    font-size: 1.4rem;
+    padding: 0.25rem;
+  }
 }
