@@ -11,6 +11,7 @@
   text-align: start;
   min-width: 0;
   overflow: hidden;
+  cursor: pointer;
 }
 
 .project-card__image {
