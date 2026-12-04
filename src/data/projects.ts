@@ -147,6 +147,7 @@ export const projects: Project[] = [
     lessonsLearned:
       "مدیریت وضعیت، مسیریابی پیشرفته، ارتباط با API، توسعه مرحله‌ای، کانتینرسازی و استقرار خودکار",
     members: ["Elena"],
+    image: "/projects/elena/orange-logo.svg",
     github: "https://github.com/elenamomeni-art/tracer-bullet-shop",
     liveUrl: "https://tracer-bullet-shop.vercel.app/",
   },

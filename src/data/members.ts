@@ -88,7 +88,20 @@ export const members: Member[] = [
       "Front-end Bootcamp · MCI (2026)",
     ],
     email: "",
-    projects: [],
+    projects: [
+      {
+        id: "tracer-bullet",
+        title: "پرتقال",
+        summary: "فروشگاه اینترنتی سوپرمارکت با React و مدیریت سبد خرید",
+        image: "/projects/elena/orange-logo.svg",
+      },
+      {
+        id: "pixelista",
+        title: "Pixelista",
+        summary: "سایت تیمی معرفی اعضا، پروژه‌ها و مقالات",
+        image: "/svg/logo.svg",
+      },
+    ],
     posts: [],
   },
   {
