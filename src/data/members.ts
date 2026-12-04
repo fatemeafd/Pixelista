@@ -82,7 +82,7 @@ export const members: Member[] = [
     bio: "فارغ‌التحصیل رشته مهندسی کامپیوتر و علاقه‌مند به طراحی و توسعه وب هستم. در بوت‌کمپ فرانت‌اند همراه اول، تجربه عملی کار با React، JavaScript و TypeScript و توسعه پروژه‌های فردی و گروهی را کسب کرده‌ام. به یادگیری مهارت‌های جدید، کار روی پروژه‌های خلاقانه و ترکیب هنر و فناوری علاقه دارم و در مسیر تقویت مهارت‌های فنی و توسعه حرفه‌ای خود هستم.",
     github: "https://github.com/elenamomeni-art",
     linkedin: "https://linkedin.com/in/elena-momeni",
-    resume: "/resumes/elena-resume.pdf",
+    resume: "/resumes/Elena-Momeni.pdf",
     education: [
       "B.Sc. in Computer Engineering · Islamic Azad University, Central Tehran Branch (2022–2026)",
       "Front-end Bootcamp · MCI (2026)",

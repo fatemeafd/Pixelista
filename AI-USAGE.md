@@ -31,3 +31,6 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-04 | Cursor | Re-review `feat/pixelistas-home` after author fixes; apply leftovers: `.home-page` scope, sticky header, palette cleanup | Checked Home vs Team pages + CSS vars |
 | 2026-12-04 | Cursor | Resolve merge conflicts: `Header.css` (align with `Header.tsx`), `Footer.css`, dedupe `App.tsx` routes/layout | `git status` no longer `UU`; compared to `Header.tsx` / `Footer.tsx` |
 | 2026-12-05 | Cursor | Member page: link projects to `/projects/:id`; lowercase member slugs (`fateme`, …) | lint + test + build |
+| 2026-12-05 | Cursor | Add Docker build/run commands to README | Checked against Dockerfile + nginx.conf |
+| 2026-12-05 | Cursor | Add `docker` job to CI workflow | Checked `.github/workflows/ci.yml` |
+| 2026-12-05 | Cursor | Update README PR section: titles/authors + per-member changed files based on merged PR history | Cross-checked PR list and changed paths against git history |
