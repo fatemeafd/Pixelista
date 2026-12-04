@@ -105,8 +105,8 @@ export const members: Member[] = [
     posts: [],
   },
   {
-    slug: "kimia",
-    name: "کیمیا",
+    slug: "Kimia",
+    name: "کیمیا راکعی",
     role: "",
     skills: ["React", "CSS"],
     image: "/members/kimia.jpeg",
@@ -120,8 +120,8 @@ export const members: Member[] = [
     posts: [],
   },
   {
-    slug: "vania",
-    name: "وانیا",
+    slug: "Vania",
+    name: "وانیا قربانی",
     role: "",
     skills: ["React", "CSS"],
     image: "/members/vania.jpeg",

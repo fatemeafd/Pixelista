@@ -7,11 +7,15 @@ type ProjectCardProps = {
   project: Project;
 };
 
+const MAX_VISIBLE_TAGS = 2;
+
 function ProjectCard({ project }: ProjectCardProps) {
   const builders = members.filter((member) =>
     project.members.includes(member.slug),
   );
   const location = useLocation();
+  const visibleTags = project.tags.slice(0, MAX_VISIBLE_TAGS);
+  const hiddenTags = project.tags.slice(MAX_VISIBLE_TAGS);
 
   return (
     <article className="project-card">
@@ -24,13 +28,23 @@ function ProjectCard({ project }: ProjectCardProps) {
         />
       )}
 
-      <h2 dir="auto">{project.title}</h2>
-      <p className="project-card__description">{project.description}</p>
+      <h2 title={project.title}>{project.title}</h2>
+      <p className="project-card__description" title={project.description}>
+        {project.description}
+      </p>
 
       <ul className="project-card__tags" aria-label="برچسب‌ها">
-        {project.tags.map((tag) => (
+        {visibleTags.map((tag) => (
           <li key={tag}>{tag}</li>
         ))}
+        {hiddenTags.length > 0 && (
+          <li
+            className="project-card__tags-more"
+            title={hiddenTags.join("، ")}
+          >
+            +{hiddenTags.length}
+          </li>
+        )}
       </ul>
 
       {builders.length > 0 && (
