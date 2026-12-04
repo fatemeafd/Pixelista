@@ -102,7 +102,13 @@ export const members: Member[] = [
         image: "/svg/logo.svg",
       },
     ],
-    posts: [],
+    posts: [
+      {
+        slug: "page-reload-404",
+        title: "خطای ۴۰۴ هنگام رفرش صفحه؛ علت و راه‌حل",
+        date: "۹ آذر ۱۴۰۵",
+      },
+    ],
   },
   {
     slug: "Kimia",
