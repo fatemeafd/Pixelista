@@ -113,3 +113,4 @@ On push/PR (`.github/workflows/ci.yml`):
 | [#25](https://github.com/fatemeafd/Pixelista/pull/25) | Fateme | pref: optimize performance |
 | [#26](https://github.com/fatemeafd/Pixelista/pull/26) | Fateme | pref: optimize seo performance |
 | [#27](https://github.com/fatemeafd/Pixelista/pull/27) | Fateme | feat: add dark theme |
+| [#28](https://github.com/fatemeafd/Pixelista/pull/28) | Fateme | chore: update member card |

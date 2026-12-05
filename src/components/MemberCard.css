@@ -62,6 +62,25 @@
   background: var(--color-sage);
   color: var(--color-forest);
   font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.member-skills__extra {
+  display: none;
+}
+
+.member-skills:hover .member-skills__extra {
+  display: list-item;
+}
+
+.member-skills li.member-skills__more {
+  background: transparent;
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.member-skills:hover .member-skills__more {
+  display: none;
 }
 
 .member-link {
