@@ -44,3 +44,6 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Dark theme toggle persisted in localStorage, applied before paint | Toggled theme, reloaded, checked home/team/projects/blog |
 | 2026-12-05 | Cursor | Document dark mode in README | Checked the new section against `index.html` and `src/index.css` |
 | 2026-12-05 | Cursor | Add PR #27 to the README pull request table | Matched title and URL to the open GitHub PR |
+| 2026-12-05 | Cursor | Add PR #28 to the README pull request table | Matched title and URL to the open GitHub PR |
+| 2026-12-05 | Cursor | Collapse member-card skills after 3 lines; show the rest on hover | Checked `/team` cards and hover on the extra count |
+| 2026-12-05 | Cursor | Simplify member skills: fixed max like ProjectCard, expand on hover | Compared to ProjectCard slice/`+N` pattern |

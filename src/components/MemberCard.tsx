@@ -8,8 +8,12 @@ type MemberCardProps = {
   member: Member;
 };
 
+const MAX_VISIBLE_SKILLS = 6;
+
 function MemberCard({ member }: MemberCardProps) {
   const [emailMessage, setEmailMessage] = useState("");
+  const visibleSkills = member.skills.slice(0, MAX_VISIBLE_SKILLS);
+  const hiddenSkills = member.skills.slice(MAX_VISIBLE_SKILLS);
 
   async function copyEmail() {
     if (!member.email) {
@@ -38,11 +42,25 @@ function MemberCard({ member }: MemberCardProps) {
       <p className="member-role">{member.role}</p>
 
       <ul className="member-skills">
-        {member.skills.map((skill) => (
+        {visibleSkills.map((skill) => (
           <li key={skill} dir="auto">
             {skill}
           </li>
         ))}
+        {hiddenSkills.map((skill) => (
+          <li key={skill} dir="auto" className="member-skills__extra">
+            {skill}
+          </li>
+        ))}
+        {hiddenSkills.length > 0 && (
+          <li
+            className="member-skills__more"
+            dir="ltr"
+            title={hiddenSkills.join("، ")}
+          >
+            +{hiddenSkills.length}
+          </li>
+        )}
       </ul>
 
       <Link className="member-link" to={`/team/${member.slug}`}>
