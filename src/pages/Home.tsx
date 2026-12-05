@@ -18,7 +18,7 @@ function Home() {
           </p>
         </div>
         <div className="hero-image">
-          <img src="/members/pixelista.jpeg" alt="Pixelista Team" />
+          <img src="/members/pixelista.webp" alt="Pixelista Team" />
         </div>
       </section>
 
