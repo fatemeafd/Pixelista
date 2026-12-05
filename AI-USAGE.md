@@ -10,14 +10,14 @@ AI use is allowed in this project if it is recorded in this file.
 
 ## Template
 
-| Date       | Tool                 | Task                        | Manual check      |
-| ---------- | -------------------- | --------------------------- | ----------------- |
+| Date | Tool | Task | Manual check |
+| --- | --- | --- | --- |
 | YYYY-MM-DD | Cursor / ChatGPT / … | What was created or changed | What you verified |
 
 ## Entries
 
 | Date | Tool | Task | Manual check |
-| ---- | ---- | ---- | ------------ |
+| --- | --- | --- | --- |
 | 2026-12-03 | Cursor | Sync `AGENT.md` routes with `App.tsx` (`/`, NotFound) | Compared to current `Routes` |
 | 2026-12-03 | Cursor | Style `MemberPage.css`: page shell, project grid/cards, post list/cards, responsive breakpoints | Checked MemberPage layout on desktop + mobile |
 | 2026-12-03 | Cursor | Fix header horizontal overflow on 320–344px (PR review) | Browser check at 320px; lint + build |
@@ -37,3 +37,6 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Open project details from a card click with onClick | Card title opens `/projects/:id`; member link opens `/team/:slug` |
 | 2026-12-05 | Cursor | Add Fateme's blog post on the nginx Docker image (`nginx-not-node`) and link it from her profile | Opened `/blog/nginx-not-node` and `/team/fateme` |
 | 2026-12-05 | Cursor | Home hero: larger team photo, 4:3 rectangle on desktop, photo below the text on small screens, same side edges as the team cards | Browser: desktop photo beside text; narrow screen text then photo; hero and team cards share both side edges |
+| 2026-12-05 | Cursor | Improve Performance: WebP member/home images, `loading="lazy"` below-the-fold, keep only Shabnam 400/700 | Checked image paths + font `@font-face`; compared sizes before/after |
+| 2026-12-05 | Cursor | Add blog post `lighthouse-performance` and link it on member profile | Opened `/blog/lighthouse-performance`; word count ≥250 |
+| 2026-12-05 | Cursor | SEO fixes: meta description in `index.html` + `public/robots.txt`; short note in performance blog | Checked Lighthouse SEO failures; robots served as real text |

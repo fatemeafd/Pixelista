@@ -81,6 +81,11 @@ export const members: Member[] = [
         title: "چرا ایمیج نهایی را با nginx ساختیم، نه با Node؟",
         date: "۱۵ آذر ۱۴۰۵",
       },
+      {
+        slug: "lighthouse-performance",
+        title: "چطور Performance سایت را برای Lighthouse بهتر کردیم؟",
+        date: "۱۶ آذر ۱۴۰۵",
+      },
     ],
   },
   {
