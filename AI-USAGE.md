@@ -48,3 +48,4 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Collapse member-card skills after 3 lines; show the rest on hover | Checked `/team` cards and hover on the extra count |
 | 2026-12-05 | Cursor | Simplify member skills: fixed max like ProjectCard, expand on hover | Compared to ProjectCard slice/`+N` pattern |
 | 2026-12-05 | Cursor | Mark section titles in every blog post with `##` so the post heading style applies | Opened several `/blog/:slug` pages and checked h2 rendering |
+| 2026-12-05 | Cursor | Fix RTL back-link arrow on ProjectDetails (`بازگشت به پروژه‌ها ←`) | Checked `/projects/pixelista` arrow sits left of the text |
