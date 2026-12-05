@@ -59,7 +59,21 @@ function BlogPost() {
           ))}
         </div>
 
-        <div className="blog-post-content">{post.content}</div>
+        <div className="blog-post-content">
+          {post.content
+            .trim()
+            .split(/\n\s*\n/)
+            .filter((block) => block.trim())
+            .map((block, index) => {
+              const text = block.trim();
+
+              if (text.startsWith("## ")) {
+                return <h2 key={index}>{text.slice(3)}</h2>;
+              }
+
+              return <p key={index}>{text}</p>;
+            })}
+        </div>
       </article>
 
       <section className="other-posts">
