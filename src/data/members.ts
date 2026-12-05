@@ -138,7 +138,7 @@ export const members: Member[] = [
   {
     slug: "kimia",
     name: "کیمیا راکعی",
-    role: "توسعه‌دهنده فرانت‌اند جونیور",
+    role: "توسعه‌دهنده جونیور فرانت‌اند",
     skills: [
       "React",
       "CSS",
