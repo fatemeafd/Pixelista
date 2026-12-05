@@ -41,3 +41,6 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Add blog post `lighthouse-performance` and link it on member profile | Opened `/blog/lighthouse-performance`; word count ≥250 |
 | 2026-12-05 | Cursor | SEO fixes: meta description in `index.html` + `public/robots.txt`; short note in performance blog | Checked Lighthouse SEO failures; robots served as real text |
 | 2026-12-05 | Cursor | Keep README Demo and Repo on separate paragraphs so save does not join them | Prettier `proseWrap: never` leaves a blank line intact |
+| 2026-12-05 | Cursor | Dark theme toggle persisted in localStorage, applied before paint | Toggled theme, reloaded, checked home/team/projects/blog |
+| 2026-12-05 | Cursor | Document dark mode in README | Checked the new section against `index.html` and `src/index.css` |
+| 2026-12-05 | Cursor | Add PR #27 to the README pull request table | Matched title and URL to the open GitHub PR |

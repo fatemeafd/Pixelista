@@ -5,6 +5,26 @@ import "./Header.css";
 
 function Header() {
   const [open, setOpen] = useState(false);
+  const [dark, setDark] = useState(
+    () => document.documentElement.dataset.theme === "dark",
+  );
+
+  function toggleTheme() {
+    const next = !dark;
+    setDark(next);
+
+    if (next) {
+      document.documentElement.dataset.theme = "dark";
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
+
+    try {
+      localStorage.setItem("pixelista-theme", next ? "dark" : "light");
+    } catch {
+      /* storage can be blocked */
+    }
+  }
 
   function closeMenu() {
     setOpen(false);
@@ -21,6 +41,16 @@ function Header() {
 
           <div className="header__actions">
             <CommandPalette />
+
+            <button
+              className="theme-toggle"
+              type="button"
+              aria-pressed={dark}
+              aria-label={dark ? "روشن کردن سایت" : "تیره کردن سایت"}
+              onClick={toggleTheme}
+            >
+              {dark ? "روشن" : "تیره"}
+            </button>
 
             <button
               className="menu-btn"

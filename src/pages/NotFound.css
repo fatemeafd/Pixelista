@@ -57,7 +57,7 @@
 .not-found__btn--ghost {
   border: 1px solid var(--color-tan);
   color: var(--color-brown-dark);
-  background: #ffffff;
+  background: var(--surface);
 }
 
 .not-found__btn--ghost:hover {
