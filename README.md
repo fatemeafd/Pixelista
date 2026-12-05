@@ -44,6 +44,12 @@ Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 | `/blog/:slug`   | Blog post      |
 | `*`             | 404            |
 
+## Dark mode
+
+The header button switches the site between light and dark. The choice is saved in `localStorage` as `pixelista-theme`.
+
+A short script in `index.html` reads that value before React loads and sets `data-theme="dark"` on `<html>`. The page stays dark after reload, without flashing light first. Dark colors reuse the CSS variables in `src/index.css`.
+
 ## Local setup
 
 ```bash
@@ -106,3 +112,4 @@ On push/PR (`.github/workflows/ci.yml`):
 | [#24](https://github.com/fatemeafd/Pixelista/pull/24) | Fateme | chore: update posts |
 | [#25](https://github.com/fatemeafd/Pixelista/pull/25) | Fateme | pref: optimize performance |
 | [#26](https://github.com/fatemeafd/Pixelista/pull/26) | Fateme | pref: optimize seo performance |
+| [#27](https://github.com/fatemeafd/Pixelista/pull/27) | Fateme | feat: add dark theme |

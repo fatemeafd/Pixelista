@@ -9,6 +9,15 @@
       content="Pixelista — پورتفولیوی تیمی بوت‌کمپ فرانت‌اند؛ معرفی اعضا، پروژه‌ها و نوشته‌های بلاگ."
     />
     <title>Pixelista</title>
+    <script>
+      try {
+        if (localStorage.getItem("pixelista-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (error) {
+        /* storage can be blocked */
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
