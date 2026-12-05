@@ -42,8 +42,10 @@
 
 .member-role {
   margin: 0;
+  min-height: 2.8em;
   color: var(--text-muted);
   font-size: 0.95rem;
+  line-height: 1.4;
 }
 
 .member-skills {
@@ -65,22 +67,39 @@
   white-space: nowrap;
 }
 
-.member-skills__extra {
-  display: none;
-}
-
-.member-skills:hover .member-skills__extra {
-  display: list-item;
-}
-
 .member-skills li.member-skills__more {
-  background: transparent;
-  color: var(--text-muted);
-  font-weight: 700;
+  position: relative;
 }
 
-.member-skills:hover .member-skills__more {
-  display: none;
+.member-skills__popup {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 50%;
+  z-index: 30;
+  width: max-content;
+  max-width: 14rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  background: var(--color-forest);
+  color: var(--surface);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: normal;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-50%) translateY(-0.15rem);
+  transition:
+    opacity 0.15s ease,
+    visibility 0.15s ease,
+    transform 0.15s ease;
+}
+
+.member-skills__more:hover .member-skills__popup {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
 }
 
 .member-link {

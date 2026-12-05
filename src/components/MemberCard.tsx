@@ -47,18 +47,12 @@ function MemberCard({ member }: MemberCardProps) {
             {skill}
           </li>
         ))}
-        {hiddenSkills.map((skill) => (
-          <li key={skill} dir="auto" className="member-skills__extra">
-            {skill}
-          </li>
-        ))}
         {hiddenSkills.length > 0 && (
-          <li
-            className="member-skills__more"
-            dir="ltr"
-            title={hiddenSkills.join("، ")}
-          >
-            +{hiddenSkills.length}
+          <li className="member-skills__more">
+            <span dir="ltr">+{hiddenSkills.length}</span>
+            <span className="member-skills__popup" dir="auto">
+              {hiddenSkills.join("، ")}
+            </span>
           </li>
         )}
       </ul>
