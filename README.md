@@ -2,7 +2,7 @@
 
 Team portfolio for the front-end bootcamp — members, projects, and blog posts.
 
-**Demo:** "https://pixelista-team.vercel.app/"
+**Demo:** https://pixelista-team.vercel.app/
 **Repo:** https://github.com/fatemeafd/Pixelista
 
 ## Team
@@ -97,3 +97,9 @@ On push/PR (`.github/workflows/ci.yml`):
 | [#16](https://github.com/fatemeafd/Pixelista/pull/16) | Fateme | feat: docker                                                                   |
 | [#17](https://github.com/fatemeafd/Pixelista/pull/17) | Vania  | feat: add Vania profile and Least Surprise project                             |
 | [#18](https://github.com/fatemeafd/Pixelista/pull/18) | Fateme | fix: fix link to member project                                                |
+| [#19](https://github.com/fatemeafd/Pixelista/pull/19) | Fateme | chore: update read me                                                          |
+| [#20](https://github.com/fatemeafd/Pixelista/pull/20) | Fateme | feat: add vercel & live url                                                    |
+| [#21](https://github.com/fatemeafd/Pixelista/pull/21) | Fateme | chore: update home project card & and blog                                     |
+| [#22](https://github.com/fatemeafd/Pixelista/pull/22) | Fateme | feat: add why react router blog                                                |
+| [#23](https://github.com/fatemeafd/Pixelista/pull/23) | Fateme | feat: why nginx blog                                                           |
+| [#24](https://github.com/fatemeafd/Pixelista/pull/24) | Fateme | chore: update posts                                                            |
