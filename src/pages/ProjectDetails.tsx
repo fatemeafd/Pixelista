@@ -43,6 +43,7 @@ function ProjectDetails() {
             className="project-details__image"
             src={project.image}
             alt={project.title}
+            loading="lazy"
           />
         )}
 
