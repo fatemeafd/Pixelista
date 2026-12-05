@@ -1,0 +1,72 @@
+<svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8FE07A"/>
+      <stop offset="100%" stop-color="#2E9E4F"/>
+    </linearGradient>
+    <linearGradient id="cartBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ED957"/>
+      <stop offset="100%" stop-color="#2E9E4F"/>
+    </linearGradient>
+    <linearGradient id="handleGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3C7A4A"/>
+      <stop offset="100%" stop-color="#1F5A32"/>
+    </linearGradient>
+  </defs>
+
+  <!-- پس‌زمینه حذف شد (شفاف) -->
+
+  <g transform="translate(60 70)">
+    <!-- دسته سبد -->
+    <path d="M40 20 L80 20 L105 60"
+      fill="none" stroke="url(#handleGrad)" stroke-width="12"
+      stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- بدنه سبد -->
+    <path d="M70 60 L240 60 L265 210 Q268 230 248 230
+      L82 230 Q62 230 65 210 Z"
+      fill="url(#cartBody)" stroke="#1F5A32" stroke-width="8"
+      stroke-linejoin="round"/>
+
+    <!-- برگ سبز داخل سبد -->
+    <g transform="translate(162 135)">
+      <path d="M0 -50 C 30 -50 55 -20 55 15 C 55 45 30 65 0 65
+        C -30 65 -55 45 -55 15 C -55 -20 -30 -50 0 -50 Z"
+        fill="url(#leafGrad)" stroke="#1F5A32" stroke-width="4"/>
+      <path d="M0 -42 L0 55 M0 -10 Q -22 -15 -38 -5 M0 -10 Q 22 -15 38 -5
+        M0 12 Q -22 8 -38 18 M0 12 Q 22 8 38 18"
+        fill="none" stroke="#E9FBE6" stroke-width="3"
+        stroke-linecap="round" opacity="0.85"/>
+
+      <!-- آیکن شیر -->
+      <g transform="translate(-24 20)">
+        <path d="M-8 -14 L8 -14 L8 -22 L-8 -22 Z" fill="#FFFFFF"/>
+        <path d="M-12 -14 L12 -14 L10 22 Q10 28 4 28 L-4 28 Q-10 28 -10 22 Z"
+          fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1.5"/>
+        <path d="M-10 -2 L10 -2 L9 20 Q9 24 4 24 L-4 24 Q-9 24 -9 20 Z"
+          fill="#CFEFFF"/>
+      </g>
+
+      <!-- آیکن گوشت -->
+      <g transform="translate(24 20)">
+        <ellipse cx="0" cy="0" rx="20" ry="15" fill="#C0392B"/>
+        <ellipse cx="0" cy="0" rx="14" ry="9" fill="#E74C3C"/>
+        <ellipse cx="-5" cy="-3" rx="4" ry="2.5" fill="#F5B7B1"/>
+        <path d="M18 -10 Q26 -16 22 -6 Q28 -4 22 2 Q26 8 18 6"
+          fill="#FFFFFF" stroke="#D0D0D0" stroke-width="1.5"/>
+      </g>
+    </g>
+
+    <!-- نوشته Freshio سفید -->
+    <text x="162" y="215" font-size="38"
+      font-weight="800" letter-spacing="-1"
+      font-family="Arial, sans-serif"
+      fill="#FFFFFF" text-anchor="middle">Freshio</text>
+
+    <!-- چرخ‌ها -->
+    <circle cx="105" cy="265" r="22" fill="#1F5A32"/>
+    <circle cx="105" cy="265" r="9" fill="#F3FBF3"/>
+    <circle cx="225" cy="265" r="22" fill="#1F5A32"/>
+    <circle cx="225" cy="265" r="9" fill="#F3FBF3"/>
+  </g>
+</svg>

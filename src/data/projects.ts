@@ -152,15 +152,31 @@ export const projects: Project[] = [
     liveUrl: "https://tracer-bullet-shop.vercel.app/",
   },
   {
-    id: "kimia-supermarket",
-    title: "فروشگاه اینترنتی کیمیا",
-    description: "اطلاعات پروژه به‌زودی تکمیل خواهد شد.",
-    problem: "",
-    solution: "",
-    tools: [],
+    id: "Freshio",
+    title: "فروشگاه اینترنتی Freshio",
+    description:
+      "فروشگاه اینترنتی سوپرمارکت با رابط واکنش‌گرا، دسته‌بندی محصولات و سبد خرید برای افزودن، حذف و تغییر تعداد",
+    problem:
+      "نیاز به طراحی واکنش‌گرا برای نمایش صحیح فروشگاه در موبایل، تبلت و دسکتاپ. دشواری دسترسی سریع به محصولات به دلیل تنوع کالاها و دسته‌بندی‌های مختلف. نیاز به سبد خرید کاربردی برای افزودن، حذف و مدیریت تعداد محصولات. نیاز به نمایش منظم اطلاعات محصولات شامل تصویر، نام و قیمت.",
+    solution:
+      "طراحی رابط کاربری واکنش‌گرا و سازگار با اندازه‌های مختلف صفحه‌نمایش. دسته‌بندی محصولات برای دسترسی آسان‌تر کاربران. پیاده‌سازی سبد خرید تعاملی برای افزودن، حذف و تغییر تعداد محصولات. طراحی کارت‌های اختصاصی محصولات و ایجاد رابط کاربری ساده و کاربرپسند برای بهبود تجربه خرید اینترنتی.",
+    tools: [
+      "HTML",
+      "JavaScript",
+      "Tailwind CSS",
+      "Vite",
+      "Swiper",
+      "JSON",
+      "GitHub Actions",
+      "GitHub Pages",
+    ],
     tags: ["Frontend", "E-commerce"],
-    lessonsLearned: "",
+    lessonsLearned:
+      "یادگیری طراحی واکنش‌گرا برای موبایل، تبلت و دسکتاپ. ساخت کامپوننت‌های قابل استفاده مجدد در React و نمایش پویای محصولات با map. مدیریت وضعیت با useState، انتقال داده با Props و مدیریت تعاملات کاربر.",
     members: ["kimia"],
+    image: "/projects/kimia/Freshio.svg",
+    github: "https://github.com/kimiarakei906-gif/message-broker-shop",
+    liveUrl: "https://message-broker-opal.vercel.app",
   },
   {
     id: "least-surprise",
