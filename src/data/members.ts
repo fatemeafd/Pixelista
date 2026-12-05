@@ -128,6 +128,11 @@ export const members: Member[] = [
         title: "چگونه وضعیت جستجو و فیلترها را با URL هماهنگ کردیم؟",
         date: "۱۴ آذر ۱۴۰۵",
       },
+      {
+        slug: "persian-search-normalize",
+        title: "چرا جست‌وجوی فارسی را قبل از مقایسه یکدست کردیم؟",
+        date: "۱۵ آذر ۱۴۰۵",
+      },
     ],
   },
   {
