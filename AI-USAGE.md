@@ -50,3 +50,6 @@ AI use is allowed in this project if it is recorded in this file.
 | 2026-12-05 | Cursor | Mark section titles in every blog post with `##` so the post heading style applies | Opened several `/blog/:slug` pages and checked h2 rendering |
 | 2026-12-05 | Cursor | Fix RTL back-link arrow on ProjectDetails (`بازگشت به پروژه‌ها ←`) | Checked `/projects/pixelista` arrow sits left of the text |
 | 2026-12-05 | Cursor | Replace theme toggle text with `light.svg` and `dark.svg` | Toggled the header button in light and dark |
+| 2026-12-05 | Cursor | Reserve two lines for member-card roles so skills and the resume button line up | Checked `/team` cards with Vania's two-line role |
+| 2026-12-05 | Cursor | Style the skill count like the tags and show the popup on hover, instead of expanding the card on hover | Opened Vania's `+12` popup on `/team` and closed it |
+| 2026-12-05 | Cursor | Restyle the extra-skills popup to match the quick-search tooltip | Hovered `+4` on `/team` and compared it with جستجوی سریع |
