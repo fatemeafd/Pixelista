@@ -144,7 +144,7 @@ export const members: Member[] = [
     bio: "  من فارق تحصیل رشته مهندسی کامپیوتر با گرایش نرم افزار هستم و در حال حاضر در زمینه مهارت هایم را در زمینه توسعه فرانت اند تقویت و گسترش می دهم تجربه کار عملی با React, JavaScript, HTML, CSS و TypeScript رو دارم و از طریق شرکت در بوت کمپ همراه اول تجربه ارزشمند کار روی یک پروژه واقعی را کسب کرده ام. به طراحی وب سایت های واکنش گرا . کاربر پسند هلاقه زیادی دارم و مشتاقم دانش و مهارت هایم را به طور مداوم افزایش دهم . ",
     github: "https://github.com/kimiarakei906-gif",
     linkedin: "https://www.linkedin.com/in/kimia-rakei-b7b520431/",
-    resume: "",
+    resume: "/resumes/kimia-Rakei.pdf",
     education: [
       "B.Sc. in Computer Engineering – Software · Yadegar-e-Imam Khomeini University (2021–2025)",
       "M.Sc. in Information Technology Engineering – E-Commerce · Islamic Azad University, Central Tehran Branch (2025–Present)",
@@ -153,7 +153,7 @@ export const members: Member[] = [
     projects: [
       {
         id: "Freshio",
-        title: "طعم تازگی، انتخاب سلامتی",
+        title: "ّFreshio",
         summary: "فروشگاه اینترنتی سوپرمارکت با React و مدیریت سبد خرید",
         image: "/projects/kimia/Freshio.svg",
       },
