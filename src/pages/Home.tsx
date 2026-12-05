@@ -18,7 +18,7 @@ function Home() {
           </p>
         </div>
         <div className="hero-image">
-          <img src="/members/pixelista.jpeg" alt="Pixelista Team" />
+          <img src="/members/pixelista.webp" alt="Pixelista Team" />
         </div>
       </section>
 
@@ -32,7 +32,7 @@ function Home() {
               key={member.slug}
             >
               {member.image ? (
-                <img src={member.image} alt={member.name} />
+                <img src={member.image} alt={member.name} loading="lazy" />
               ) : null}
               <div className="info">
                 <div className="name">{member.name}</div>

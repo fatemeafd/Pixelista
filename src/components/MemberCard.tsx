@@ -26,7 +26,12 @@ function MemberCard({ member }: MemberCardProps) {
   return (
     <article className="member-card">
       <Link to={`/team/${member.slug}`} className="member-card__identity">
-        <img className="member-avatar" src={member.image} alt={member.name} />
+        <img
+          className="member-avatar"
+          src={member.image}
+          alt={member.name}
+          loading="lazy"
+        />
         <h2>{member.name}</h2>
       </Link>
 
